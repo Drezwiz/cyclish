@@ -1,0 +1,320 @@
+[{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3ce"
+  },
+  "name": "Manchester City",
+  "description": "Discover top-quality Manchester City jerseys at Cyclish! Find the latest Man City kits and customizable options. Enjoy fast delivery throughout Kenya. Support your team in style today!",
+  "slug": "manchester-city",
+  "image": "https://festinekt.s3.amazonaws.com/66c962ea84fff69e88e54c61dcb3ae241ece158864fa480ae7802f9d324a6776",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.950Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.950Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3cf"
+  },
+  "name": "Barcelona",
+  "description": "Shop the latest FC Barcelona jerseys at Cyclish! Browse our collection of authentic and customizable Barça kits. Fast shipping available throughout Kenya. Celebrate your passion for Barça with style!",
+  "slug": "barcelona",
+  "image": "https://festinekt.s3.amazonaws.com/b0f619d939e4e709f9a8a75df8e47b52dc6942fcacf4918bb8d803b740c0c297",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.950Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.950Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3d0"
+  },
+  "name": "Manchester United",
+  "description": "Shop authentic Manchester United jerseys at Cyclish! Explore our exclusive collection of custom and classic Man Utd kits. Fast shipping across Kenya. Order now to show your Red Devils pride!",
+  "slug": "manchester-united",
+  "image": "https://festinekt.s3.amazonaws.com/81b1be95326d432425ac77c8de46554b443aef8b1cfdc1a7479cd7cb4024983a",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3d1"
+  },
+  "name": "Arsenal",
+  "description": "Explore top-tier Arsenal jerseys at Cyclish! Shop from our diverse selection of official and customizable Arsenal FC kits. Fast delivery across Kenya. Gear up to cheer on the Gunners with style and pride!",
+  "slug": "arsenal",
+  "image": "https://festinekt.s3.amazonaws.com/ace73acf1b6195477c805981faf85c2735eee56df717bf82b5d895a481dd35d1",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3d2"
+  },
+  "name": "Real Madrid",
+  "description": "Discover authentic Real Madrid jerseys at Cyclish! Choose from a wide selection of official and customizable Real Madrid kits. Fast delivery throughout Kenya. Show your support for Los Blancos in style!",
+  "slug": "real-madrid",
+  "image": "https://festinekt.s3.amazonaws.com/1d427dc3f6738c0bb1bf68980f69b5d8cd18e746d0c50af848927b445f7cc8d6",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "name": "Liverpool",
+  "description": "Shop the latest Liverpool jerseys at Cyclish! Shop for official and customizable Liverpool FC kits. Fast shipping across Kenya. Wear your Reds pride with top-quality jerseys today!",
+  "slug": "liverpool",
+  "image": "https://festinekt.s3.amazonaws.com/ecce78af9192ca6673ae1bf8ddc79c21a09071e0e375c503adbc636ba12ece15",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3d4"
+  },
+  "name": "Bayern Munich",
+  "description": "Shop the latest Bayern Munich jerseys at Cyclish! Discover a wide selection of official and customizable Bayern kits. Fast shipping available throughout Kenya. Show your support for the Bavarian giants in true style!",
+  "slug": "bayern-munich",
+  "image": "https://festinekt.s3.amazonaws.com/f6e03c1886d5d0903a50856b7192e6530cea819f8091197c8f54f1af19c35d01",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda8"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3d5"
+  },
+  "name": "Chelsea",
+  "description": "Get the latest Chelsea jerseys right here at Cyclish! Choose from a variety of authentic and customizable Chelsea FC kits. Fast delivery available across Kenya. Show your Blues loyalty in style!",
+  "slug": "chelsea",
+  "image": "https://festinekt.s3.amazonaws.com/6c72148108e52402b910c1944009c28c5db458243d367d21abd73e1edf0be847",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3d6"
+  },
+  "name": "PSG",
+  "description": "Score the newest PSG jerseys at Cyclish! Shop our selection of Paris Saint-Germain kits, available in custom and standard designs. Fast shipping across Kenya. Wear your PSG pride with style!",
+  "slug": "psg",
+  "image": "https://festinekt.s3.amazonaws.com/76fccc2fc370e1b8d53672b9d14d0e9bb07902724cd19fe35c2039cd802125c1",
+  "league": {
+    "$oid": "663692a0d1b8cea14804edaa"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3d7"
+  },
+  "name": "AC Milan",
+  "description": "Get your hands on the latest AC Milan jerseys at Cyclish! Shop from a selection of official and customizable AC Milan kits. Quick delivery across Kenya. Support the Rossoneri in style with our top-quality jerseys!",
+  "slug": "ac-milan",
+  "image": "https://festinekt.s3.amazonaws.com/d99ec5036f0e54a8a8e0d9427a4c37056081a23e98e219dd1f14fcfa04d730c0",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3d8"
+  },
+  "name": "Inter Milan",
+  "description": "Explore our premium range of Inter Milan jerseys at Cyclish! Find authentic Inter kits and customizable options perfect for fans. Quick delivery throughout Kenya. Show your Nerazzurri spirit today!",
+  "slug": "inter-milan",
+  "image": "https://festinekt.s3.amazonaws.com/923960b34f3827f8193a2ae1c36e48152c7bb3cb3bfcae74d302a560b264ecc7",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "663697e77bcabc2d4900b3d9"
+  },
+  "name": "Juventus",
+  "description": "Find your perfect Juventus jersey at Cyclish! Choose from a wide range of official and customizable Juve kits. Quick shipping throughout Kenya. Celebrate your love for the Bianconeri with our high-quality jerseys!",
+  "slug": "juventus",
+  "image": "https://festinekt.s3.amazonaws.com/93e30e375130e88c3751c44abd48a2981f7c50d6d012e9e4dbfab8599d1ee8cf",
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-04T20:17:43.951Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "66538f67836b3e4d4f81fa00"
+  },
+  "name": "Japan",
+  "description": "Shop the latest Japan jerseys at Cyclish! Discover a wide selection of official and customizable Japan kits. Fast shipping available throughout Kenya and Africa",
+  "slug": "japan",
+  "image": "https://festinekt.s3.amazonaws.com/608ffff2b90e1b9a4a072cf5e609324b3a898e90e9ff1922d532213d561eaa75",
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-05-26T19:37:11.539Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-26T19:37:11.539Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6660bef55abd1a9ae08f34f0"
+  },
+  "name": "Brazil",
+  "description": "Shop the latest Brazil jerseys at Cyclish! Discover a wide selection of official and customizable Brazil kits. Fast shipping available throughout Kenya and Africa",
+  "slug": "brazil",
+  "image": "https://festinekt.s3.amazonaws.com/4dc00c381f26043ebd3af4f2efc43e00b7b6ef6c080373eefcfed574ceb304b5",
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-06-05T19:39:33.016Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-05T19:39:33.016Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6660c2c33a500cf08431c4a6"
+  },
+  "name": "Red bull",
+  "description": "Shop the latest Red bull Racing jerseys at Cyclish! Discover a wide selection of official and customizable Red bull kits. Fast shipping available throughout Kenya and Africa",
+  "slug": "red-bull",
+  "image": "https://festinekt.s3.amazonaws.com/49f964115790a1492e4dd644ed7633436a218b11bf8df4373671589357179833",
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-06-05T19:55:47.982Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-05T19:55:47.982Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "666fd891fa7a0f57f87423e5"
+  },
+  "name": "Argentina",
+  "description": "Shop the latest Argentina jerseys at Cyclish! Discover a wide selection of official and customizable Argentina kits. Fast shipping available throughout Kenya and Africa",
+  "slug": "argentina",
+  "image": "https://festinekt.s3.amazonaws.com/0227e40eabdbca2a709fd20386e34de6ea1026d38ba6775f2db68a4eefbfbc9f",
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "status": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2024-06-17T06:32:49.799Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-17T06:32:49.799Z"
+  }
+}]

@@ -1,0 +1,675 @@
+[
+  {
+    "locationName": "Airport",
+    "agents": [
+      ""
+    ]
+  },
+  {
+    "locationName": "Allsops, Ruaraka",
+    "agents": [
+      "Qwanza laundry and dry cleaners"
+    ]
+  },
+  {
+    "locationName": "Bakarani-Kisauni",
+    "agents": [
+      "Gambo webs center"
+    ]
+  },
+  {
+    "locationName": "BAMBURI MWISHO",
+    "agents": [
+      "AISHATHRIFT"
+    ]
+  },
+  {
+    "locationName": "BAMBURI NAIVAS",
+    "agents": [
+      "Calha beauty parlour"
+    ]
+  },
+  {
+    "locationName": "BAMBURI VESCON",
+    "agents": [
+      "Royal Closet",
+      "Taiwan Electricals"
+    ]
+  },
+  {
+    "locationName": "BANANA KARURI",
+    "agents": [
+      "Njumu House"
+    ]
+  },
+  {
+    "locationName": "BOMBOLULU",
+    "agents": [
+      "Alemakwa Shop"
+    ]
+  },
+  {
+    "locationName": "BURUBURU",
+    "agents": [
+      "Hope Salon",
+      "Chravin Auto Spares",
+      "Blackpoint Buruburu"
+    ]
+  },
+  {
+    "locationName": "CBD-MOMBASA",
+    "agents": [
+      "Pickup Mtaani Mombasa"
+    ]
+  },
+  {
+    "locationName": "CBD-TOWN NAIROBI",
+    "agents": [
+      "Pickup mtaani Star-mall C1,C2",
+      "Philadelphia house 3rd Floor Wing A"
+    ]
+  },
+  {
+    "locationName": "CHAANI",
+    "agents": [
+      "Mashallah shop"
+    ]
+  },
+  {
+    "locationName": "CHOKA",
+    "agents": [
+      "WAMPUM EXCECUTIVE SPA"
+    ]
+  },
+  {
+    "locationName": "DAGORETTI CORNER",
+    "agents": [
+      ""
+    ]
+  },
+  {
+    "locationName": "DOCKS",
+    "agents": [
+      "Geewel limited"
+    ]
+  },
+  {
+    "locationName": "DONHOLM",
+    "agents": [
+      "ARCADELINK"
+    ]
+  },
+  {
+    "locationName": "EASTLEIGH",
+    "agents": [
+      ""
+    ]
+  },
+  {
+    "locationName": "FEDHA",
+    "agents": [
+      "Battery center"
+    ]
+  },
+  {
+    "locationName": "GARDEN ESTATE",
+    "agents": [
+      "Kitu White"
+    ]
+  },
+  {
+    "locationName": "GITHURAI",
+    "agents": [
+      "Sanfram pharmacy"
+    ]
+  },
+  {
+    "locationName": "GREAT WALL GARDENS(ATHI RIVER)",
+    "agents": [
+      "Urbanika Enterprises"
+    ]
+  },
+  {
+    "locationName": "GUMBA ESTATE",
+    "agents": [
+      ""
+    ]
+  },
+  {
+    "locationName": "IMARA DAIMA",
+    "agents": [
+      "Red collections"
+    ]
+  },
+  {
+    "locationName": "INDUSTRIAL AREA",
+    "agents": [
+      "Karacare pharmacy"
+    ]
+  },
+  {
+    "locationName": "JAMHURI ESTATE",
+    "agents": [
+      "SHOPDIRECT"
+    ]
+  },
+  {
+    "locationName": "JOMVU",
+    "agents": [
+      "PR HOUSEHOLDS"
+    ]
+  },
+  {
+    "locationName": "JUJA",
+    "agents": [
+      "Crown Beuty Shop",
+      "Anaya Pharmacy",
+      "Jimngash Phones and Accessories"
+    ]
+  },
+  {
+    "locationName": "KAHAWA SUKARI",
+    "agents": [
+      "Shades of beauty"
+    ]
+  },
+  {
+    "locationName": "KAHAWA WENDANI",
+    "agents": [
+      "Everything Mystique",
+      "HAIR BY DEE KE LOC STUDIO",
+      "LEOBABY COLLECTION"
+    ]
+  },
+  {
+    "locationName": "KAMITI CORNER",
+    "agents": [
+      "Vitahealth chemist"
+    ]
+  },
+  {
+    "locationName": "KANGEMI",
+    "agents": [
+      "Flexnett Cyber"
+    ]
+  },
+  {
+    "locationName": "KAREN",
+    "agents": [
+      "Meditas",
+      "Karen Shopping Center - TANDUKA SHOP"
+    ]
+  },
+  {
+    "locationName": "KASARANI",
+    "agents": [
+      "A & S Baby World and Party Essentials",
+      "Janpharm Pharmaceuticals",
+      "NORTHWAYS STATIONERIES",
+      "Pinky Rosy",
+      "Fancy Mitumba"
+    ]
+  },
+  {
+    "locationName": "KAWANGWARE",
+    "agents": [
+      "KABBY KIDS GLAM"
+    ]
+  },
+  {
+    "locationName": "KENYATTA UNIVERSITY(KU)",
+    "agents": [
+      "YOUnique stationery"
+    ]
+  },
+  {
+    "locationName": "KIAMBU",
+    "agents": [
+      "Nails safari by Hannah"
+    ]
+  },
+  {
+    "locationName": "KIAMBU KIRIGITI",
+    "agents": [
+      "Andy Kids",
+      "SOFTIDE VENTURES"
+    ]
+  },
+  {
+    "locationName": "KIKUYU",
+    "agents": [
+      "The college",
+      "Refresh/Culligan Water"
+    ]
+  },
+  {
+    "locationName": "KIMBO",
+    "agents": [
+      "Chess & Checkers"
+    ]
+  },
+  {
+    "locationName": "KINOO",
+    "agents": [
+      "Aigle Pharmacy"
+    ]
+  },
+  {
+    "locationName": "KISERIAN",
+    "agents": [
+      "Xtreme Media Kiserian"
+    ]
+  },
+  {
+    "locationName": "KITENGELA",
+    "agents": [
+      "Suds and duds Kitengela",
+      "Debby cosmetics",
+      "Keysha beauty parlour"
+    ]
+  },
+  {
+    "locationName": "KITISURU",
+    "agents": [
+      "Fyty barber & Spa"
+    ]
+  },
+  {
+    "locationName": "KAHAWA WEST",
+    "agents": [
+      "Calfix Phone Repair"
+    ]
+  },
+  {
+    "locationName": "LANGATA",
+    "agents": [
+      "Trend M Salon",
+      "PUREEZ BEAUTY PLACE",
+      "Karacare Pharmacy Langata",
+      "NABZ Kids Fashion",
+      "Meissy Beauty",
+      "Geoline K Limited"
+    ]
+  },
+  {
+    "locationName": "LAVINGTON",
+    "agents": [
+      "Halfpriced Books, Lavington Mall",
+      "THE SILICONE SHOP",
+      "URBAN FINE DECOR"
+    ]
+  },
+  {
+    "locationName": "LEISURE",
+    "agents": [
+      "Jetal Kenya Autoparts"
+    ]
+  },
+  {
+    "locationName": "LOWER KABETE",
+    "agents": [
+      "SNC Beauty"
+    ]
+  },
+  {
+    "locationName": "LUCKY SUMMER",
+    "agents": [
+      "Qwanza Dry Cleaners, Lucky Summer Estate"
+    ]
+  },
+  {
+    "locationName": "MADARAKA",
+    "agents": [
+      "Madaraka Shopping Ctr-Makeos Auto Spare"
+    ]
+  },
+  {
+    "locationName": "MAGONGO",
+    "agents": [
+      "BIDAN CYBER SERVICES",
+      "WIRELESS NETZONE"
+    ]
+  },
+  {
+    "locationName": "MAKUPA",
+    "agents": [
+      "Jua Kali pharmacy"
+    ]
+  },
+  {
+    "locationName": "MARURUI",
+    "agents": [
+      "Duka Moja"
+    ]
+  },
+  {
+    "locationName": "MATASIA",
+    "agents": [
+      "The Scotts Entertainment"
+    ]
+  },
+  {
+    "locationName": "MIGADINI",
+    "agents": [
+      "Green Field Butchery",
+      "LC's NAIL BAR,BARBER AND SPA",
+      "Trends Entertainment"
+    ]
+  },
+  {
+    "locationName": "MIKINDANI",
+    "agents": [
+      "Cortez movie shop ENT.."
+    ]
+  },
+  {
+    "locationName": "MIREMA DRIVE",
+    "agents": [
+      "Licks and sips"
+    ]
+  },
+  {
+    "locationName": "MIRITINI",
+    "agents": [
+      "Fast Home Solutions"
+    ]
+  },
+  {
+    "locationName": "MKOMANI",
+    "agents": [
+      "Malaika Thrift Shop"
+    ]
+  },
+  {
+    "locationName": "MLOLONGO",
+    "agents": [
+      "Cyber studio",
+      "SPARTANS"
+    ]
+  },
+  {
+    "locationName": "MSHOMORONI",
+    "agents": [
+      "Vich Technologies"
+    ]
+  },
+  {
+    "locationName": "MTWAPA",
+    "agents": [
+      "Mama Wambui's Shop, Rhino Mtwapa",
+      "TOP LAGER",
+      "Danta Graphics Entertainment",
+      "Sonya Beauty Salon",
+      "MagDy's Premium Barbershop and Hair Salon"
+    ]
+  },
+  {
+    "locationName": "MUTHIGA",
+    "agents": [
+      "COLE PALMER GEN SHOP"
+    ]
+  },
+  {
+    "locationName": "NGARA",
+    "agents": [
+      "Melbur Foods"
+    ]
+  },
+  {
+    "locationName": "NGONG RACECOURSE",
+    "agents": [
+      "Karacare pharmacy Ngong Racecourse"
+    ]
+  },
+  {
+    "locationName": "NGONG ROAD",
+    "agents": [
+      "Karacare pharmacy Ngong road"
+    ]
+  },
+  {
+    "locationName": "NGONG TOWN",
+    "agents": [
+      "African Gift Shop",
+      "PRINTHUB CYBER"
+    ]
+  },
+  {
+    "locationName": "NYALI",
+    "agents": [
+      "PRINTHUB CYBER"
+    ]
+  },
+  {
+    "locationName": "NYALI KONGOWEA",
+    "agents": [
+      "Amazon Trendy Beauty Space",
+      "Gene Movie Shop"
+    ]
+  },
+  {
+    "locationName": "NYAYO(EMBAKASI)",
+    "agents": [
+      "Nyayo Estate-The Link Cyber"
+    ]
+  },
+  {
+    "locationName": "NAIROBI WEST",
+    "agents": [
+      "Samken Electronic"
+    ]
+  },
+  {
+    "locationName": "RIDGEWAYS",
+    "agents": [
+      "Bizsure insurance agency"
+    ]
+  },
+  {
+    "locationName": "RIRUTA",
+    "agents": [
+      "Shop500"
+    ]
+  },
+  {
+    "locationName": "ROASTERS",
+    "agents": [
+      "SETIA KIARA PHARMACY next to quickmart roasters",
+      "Winks Electricals",
+      "MACLIZ DRYCLEANERS"
+    ]
+  },
+  {
+    "locationName": "RONGAI",
+    "agents": [
+      "Xtreme Media- Behind Former Tumaini",
+      "Xtreme Media Kware",
+      "Xtreme Media Kobil",
+      "Extreme media maasai lodge",
+      "Xtreme media Tuskys"
+    ]
+  },
+  {
+    "locationName": "ROYSAMBU FLYOVER",
+    "agents": [
+      "DMPOLIN"
+    ]
+  },
+  {
+    "locationName": "ROYSAMBU LUMUMBA DRIVE",
+    "agents": [
+      "Cindy's happytoes collection"
+    ]
+  },
+  {
+    "locationName": "RUAI",
+    "agents": [
+      "Vision Tech Cyber"
+    ]
+  },
+  {
+    "locationName": "RUAKA",
+    "agents": [
+      "Kandy's Beauty Salon",
+      "Allqute dynasty cosmetic",
+      "Baby paradise 254",
+      "Homecare and Hardware Two rivers"
+    ]
+  },
+  {
+    "locationName": "RUIRU BYPASS",
+    "agents": [
+      "Kwanzakids babyshop store",
+      "THRIFT WORLD KENYA"
+    ]
+  },
+  {
+    "locationName": "RUIRU NDANI",
+    "agents": [
+      "The Changes"
+    ]
+  },
+  {
+    "locationName": "SAIKA",
+    "agents": [
+      "Adana Kids Fashion"
+    ]
+  },
+  {
+    "locationName": "SHANZU",
+    "agents": [
+      "Queens thrift"
+    ]
+  },
+  {
+    "locationName": "SOUTH B",
+    "agents": [
+      "German Store",
+      "Ellys Drycleaner South B"
+    ]
+  },
+  {
+    "locationName": "SOUTH C",
+    "agents": [
+      "Makeup Overhaul",
+      "BRIDAL FAIRIES COLLECTION"
+    ]
+  },
+  {
+    "locationName": "SYOKIMAU",
+    "agents": [
+      "Pals Beauty shop",
+      "Syokimau Luqman Petro Station-Ecobella Tyres",
+      "Syokimau katani Rd-Rakel's Bakery",
+      "The Lighthouse Acquariums",
+      "Felly's Salon"
+    ]
+  },
+  {
+    "locationName": "THIKA CBD",
+    "agents": [
+      "Rent A Shelf Hub Thika"
+    ]
+  },
+  {
+    "locationName": "THINDIGUA",
+    "agents": [
+      "FERUZI TOWERS/CUSH KIDS"
+    ]
+  },
+  {
+    "locationName": "THOGOTO",
+    "agents": [
+      "Kin pharmacy"
+    ]
+  },
+  {
+    "locationName": "TMALL(LANGATA RD)",
+    "agents": [
+      "Chamkat Enterpises"
+    ]
+  },
+  {
+    "locationName": "TRANSAMI",
+    "agents": [
+      "Marsha Cyber"
+    ]
+  },
+  {
+    "locationName": "TRM(ROYSAMBU",
+    "agents": [
+      "Sisters Laundry"
+    ]
+  },
+  {
+    "locationName": "TUDOR",
+    "agents": [
+      "Zaj auto shop"
+    ]
+  },
+  {
+    "locationName": "UMOJA",
+    "agents": [
+      "Christine stall 212 Umoja market",
+      "Erico Studio",
+      "Exxioni dry cleaners umoja inner core",
+      "Exxioni dry cleaners umoja market"
+    ]
+  },
+  {
+    "locationName": "USIU",
+    "agents": [
+      "Everything Mystiq USIU"
+    ]
+  },
+  {
+    "locationName": "UTAWALA",
+    "agents": [
+      "Sheks Baby Shop",
+      "Streamlink Entertainment (Movie shop)"
+    ]
+  },
+  {
+    "locationName": "UTHIRU",
+    "agents": [
+      "Annas oven bake house"
+    ]
+  },
+  {
+    "locationName": "UPPERHILL",
+    "agents": [
+      "Ragati Road"
+    ]
+  },
+  {
+    "locationName": "VILLAGE MARKET",
+    "agents": [
+      "Halfpriced books Village Market"
+    ]
+  },
+  {
+    "locationName": "WESTLANDS",
+    "agents": [
+      "Homecare and Hardware Sarit"
+    ]
+  },
+  {
+    "locationName": "YAYA(KILIMANI)",
+    "agents": [
+      "Homecare&Hardware"
+    ]
+  },
+  {
+    "locationName": "ZIMMERMAN",
+    "agents": [
+      "Mathao Cyber",
+      "Megatex fresh products"
+    ]
+  },
+  {
+    "locationName": "KOMAROCK",
+    "agents": [
+      "Endless Fancy Wear"
+    ]
+  }
+]

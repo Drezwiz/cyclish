@@ -1,0 +1,4067 @@
+[{
+  "_id": {
+    "$oid": "66368aaef59c3564e060bf15"
+  },
+  "firstName": "Isaac",
+  "lastName": "Tingo",
+  "username": "isaactingo",
+  "phoneNumber": {
+    "$numberLong": "254742836404"
+  },
+  "email": "newtontingo@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/31.jpg",
+  "roleID": "superAdmin",
+  "password": "$2b$10$Rha6hPixLBdc2MfegESOAuaMbgVV3jygbGNdg0KZ4UCQLTuP3BUku",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66368aaef59c3564e060bf16"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66368aaef59c3564e060bf17"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66368aaef59c3564e060bf18"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66368aaef59c3564e060bf19"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "channel": "cyclishWeb",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-05-04T19:21:18.224Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-17T13:54:36.376Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6637839066c84da7f9c9078c"
+  },
+  "firstName": "Claire",
+  "lastName": "Kirill",
+  "username": "user_411582",
+  "phoneNumber": {
+    "$numberLong": "254742836404"
+  },
+  "email": "clairekirill@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "superAdmin",
+  "password": "$2b$10$KEpD5jhJx8v/SEvAu4o3su5hJdQeFhBS3uB7SOhYoHBQElueJoNaa",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6637839066c84da7f9c9078d"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6637839066c84da7f9c9078e"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6637839066c84da7f9c9078f"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6637839066c84da7f9c90790"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-05-05T13:03:12.861Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T20:35:51.722Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6638d88dc53573a98441be98"
+  },
+  "firstName": "Custom Jerseys",
+  "lastName": "Kenya",
+  "username": "user_647056",
+  "phoneNumber": {
+    "$numberLong": "254724753175"
+  },
+  "email": "cyclishkenya@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKCeNQbSreqApUL7mW83OTy6WG_0idqgLsS0-HVAYpF3k2e1gA=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$vGbCdiBo0zkpCoKU9BTkmessLChmqKAq67YJMkUAVoxrgJ3kmDuau",
+  "googleUserID": "$2b$10$vGbCdiBo0zkpCoKU9BTkmessLChmqKAq67YJMkUAVoxrgJ3kmDuau",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638d88dc53573a98441be99"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638d88dc53573a98441be9a"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638d88dc53573a98441be9b"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638d88dc53573a98441be9c"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-05-06T13:18:05.727Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-23T08:39:24.277Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6638e97c579e8faf5a998704"
+  },
+  "firstName": "John",
+  "lastName": "Stuff",
+  "username": "user_308789",
+  "phoneNumber": null,
+  "email": "newtonetingo98@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$YMNsRooIQfmyyxTILyOPeOkR8qr8sCJQoMGItikWd.y5ajlbNq0hG",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638e97c579e8faf5a998705"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638e97c579e8faf5a998706"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638e97c579e8faf5a998707"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638e97c579e8faf5a998708"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-05-06T14:30:20.733Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-06T14:30:20.733Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "firstName": "Tabbie",
+  "lastName": "Neema",
+  "username": "user_425316",
+  "phoneNumber": {
+    "$numberLong": "254724753175"
+  },
+  "email": "tabbieeneema@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$KbwG39mHO4V33nhMFmnYi.jtcx9OR77f3tJh9xRtk/TpGgEFgzZ5u",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638f3c668e973c9a71e4e68"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638f3c668e973c9a71e4e69"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638f3c668e973c9a71e4e6a"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6638f3c668e973c9a71e4e6b"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-05-06T15:14:14.887Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-19T14:49:14.307Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6639d1d676f6b58b41e306f0"
+  },
+  "firstName": "Amos",
+  "lastName": "Mbeki",
+  "username": "user_219442",
+  "phoneNumber": {
+    "$numberLong": "254791574998"
+  },
+  "email": "amosmbeki@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIN3wbOkuR5E8-oQV6QYfQj6B5eHilYaHO6fWZ58rHfJzlSJOQ=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$fIdGuPq3XnA22Vr8NAtwO.bWE35lLze./EUQAZU5SkzImgjwQu5L6",
+  "googleUserID": "$2b$10$fIdGuPq3XnA22Vr8NAtwO.bWE35lLze./EUQAZU5SkzImgjwQu5L6",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6639d1d676f6b58b41e306f1"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6639d1d676f6b58b41e306f2"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6639d1d676f6b58b41e306f3"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6639d1d676f6b58b41e306f4"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-05-07T07:01:42.540Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-15T16:34:43.106Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "663a76b1980809ff803d8b65"
+  },
+  "firstName": "Mark",
+  "lastName": "Henry",
+  "username": "user_774883",
+  "phoneNumber": null,
+  "email": "henrymark5308@icloud.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$rohlAGyKV1yTi6JuucIVpeYy7bl8SaF73wUjd5OfXgJMWX5OpluSK",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "663a76b1980809ff803d8b66"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "663a76b1980809ff803d8b67"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "663a76b1980809ff803d8b68"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "663a76b1980809ff803d8b69"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-05-07T18:45:05.685Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-07T18:45:05.685Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "663b49c3609647ad2b6e011e"
+  },
+  "firstName": "chris",
+  "lastName": "mokeme",
+  "username": "user_523963",
+  "phoneNumber": null,
+  "email": "chrismokeme@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJYRd7hbZwoA9jvRch0MSimlVrCifylrs-2hx4FOYyDryZD-g=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$IICeTUIFP8mOBvd43SWeQe3JR06cmYnE5cvDINbZzmAUyOoOhS2lC",
+  "googleUserID": "$2b$10$IICeTUIFP8mOBvd43SWeQe3JR06cmYnE5cvDINbZzmAUyOoOhS2lC",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "663b49c3609647ad2b6e011f"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "663b49c3609647ad2b6e0120"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "663b49c3609647ad2b6e0121"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "663b49c3609647ad2b6e0122"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-05-08T09:45:39.591Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-08T09:45:39.591Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6647acd29f7c1687cc693d71"
+  },
+  "firstName": "New Tone",
+  "lastName": "Beats",
+  "username": "user_770056",
+  "phoneNumber": null,
+  "email": "ape30business@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJA6dcUI8DBXPJaAbAk_cOl3o_U4LKM539wg_XQWlAQ_DZIu8g=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$5BoaCF4dXcufwiH9ToxVLeQPno3P6hitY31UtboowQeXygFFeoa3S",
+  "googleUserID": "$2b$10$5BoaCF4dXcufwiH9ToxVLeQPno3P6hitY31UtboowQeXygFFeoa3S",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6647acd29f7c1687cc693d72"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6647acd29f7c1687cc693d73"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6647acd29f7c1687cc693d74"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6647acd29f7c1687cc693d75"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-05-17T19:15:30.376Z"
+  },
+  "updatedAt": {
+    "$date": "2024-05-17T19:15:30.376Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "665ca2f4dc4a171d6b4dd2db"
+  },
+  "firstName": "Garang",
+  "lastName": "Kiariga",
+  "username": "user_256686",
+  "phoneNumber": null,
+  "email": "garangkiariga@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocK7wWlN9f760DxjEwHU2tFW0TFi3_AXrU6G339wXRrvUSQOHo6f=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$6n1nF4dciDjVIgvy1fwkiu6levzFZ4QbzZK7MZm0WubHE3lm6ePEa",
+  "googleUserID": "$2b$10$6n1nF4dciDjVIgvy1fwkiu6levzFZ4QbzZK7MZm0WubHE3lm6ePEa",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "665ca2f4dc4a171d6b4dd2dc"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "665ca2f4dc4a171d6b4dd2dd"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "665ca2f4dc4a171d6b4dd2de"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "665ca2f4dc4a171d6b4dd2df"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-06-02T16:51:00.052Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-02T16:51:00.052Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "666d842df2223a7e2e79a626"
+  },
+  "firstName": "Timothy",
+  "lastName": "Winston",
+  "username": "user_842918",
+  "phoneNumber": null,
+  "email": "videorouterdope1@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIK37PGkNBhHJ7bezw1S5Qax3leX3qQwBizvfNqT3qrKXvYVY8m=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$ZplD7nQJL0twnN2iZ6/4FeRlEqTJCBlYlLiO68yPSEbQ.W9ufr.wu",
+  "googleUserID": "$2b$10$ZplD7nQJL0twnN2iZ6/4FeRlEqTJCBlYlLiO68yPSEbQ.W9ufr.wu",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "666d842df2223a7e2e79a627"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "666d842df2223a7e2e79a628"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "666d842df2223a7e2e79a629"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "666d842df2223a7e2e79a62a"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-06-15T12:08:13.722Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-15T12:08:13.722Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "666e83ebf2223a7e2e7a8bd0"
+  },
+  "firstName": "Oscar",
+  "lastName": "Karah",
+  "username": "user_842918",
+  "phoneNumber": null,
+  "email": "oscarbrayo18@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocITr0oANEiXVlotMYQ35GvOIJtWK9hQ8fJZPz-9kf38gMTFUz25=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$yW4iKeOdq328S2R2RQOe4eaQlv.v3OLF0I6JMAureegiPFAvJzR3m",
+  "googleUserID": "$2b$10$yW4iKeOdq328S2R2RQOe4eaQlv.v3OLF0I6JMAureegiPFAvJzR3m",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "666e83ebf2223a7e2e7a8bd1"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "666e83ebf2223a7e2e7a8bd2"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "666e83ebf2223a7e2e7a8bd3"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "666e83ebf2223a7e2e7a8bd4"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-06-16T06:19:23.845Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-16T06:19:23.845Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "667026da1a366764e9bf4c0c"
+  },
+  "firstName": "Jb",
+  "lastName": "Abdi",
+  "username": "user_987967",
+  "phoneNumber": {
+    "$numberLong": "254745130978"
+  },
+  "email": "jbabdi05@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJYmMCIf7xv-Kp0AIJk2Ra6g1vv9qBHqgK3jnesKlSr7RqPcw=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$6YmFPt7bRTCxUQvgLfrlpOJko71HVZMmXApvuNGhs116D3y0Tt8Fa",
+  "googleUserID": "$2b$10$6YmFPt7bRTCxUQvgLfrlpOJko71HVZMmXApvuNGhs116D3y0Tt8Fa",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667026da1a366764e9bf4c0d"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667026da1a366764e9bf4c0e"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667026da1a366764e9bf4c0f"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667026da1a366764e9bf4c10"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-06-17T12:06:50.639Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-17T12:09:41.868Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66740914829ab09e45387c32"
+  },
+  "firstName": "EZRAH",
+  "lastName": "NYAKUNDI",
+  "username": "user_842971",
+  "phoneNumber": {
+    "$numberLong": "254793657997"
+  },
+  "email": "ezrahnyakundi62@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKO54KAQmrkLRhPWiJV-YiIqn0C7k7811ImHpOZ2VwStoU1tv-i=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$hJJenCpWlDLcAoKC8z/Tn.Q76M.R25kribv0dEyCiwAIgBdhJuF5q",
+  "googleUserID": "$2b$10$hJJenCpWlDLcAoKC8z/Tn.Q76M.R25kribv0dEyCiwAIgBdhJuF5q",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66740914829ab09e45387c33"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66740914829ab09e45387c34"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66740914829ab09e45387c35"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66740914829ab09e45387c36"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-06-20T10:48:52.852Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-20T10:51:29.688Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6674663c829ab09e4538beff"
+  },
+  "firstName": "Erick",
+  "lastName": "Were",
+  "username": "user_842971",
+  "phoneNumber": null,
+  "email": "erick1were@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJFZAgo4wbdiEzQK_TehhtGenYdrvxbSgCIZ9O3-DKgs7iBX9E=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$QhkMfeYT4B8cSkCxgTm0huhejtgCkIt66kf07EDD0OLTtwU62XzrK",
+  "googleUserID": "$2b$10$QhkMfeYT4B8cSkCxgTm0huhejtgCkIt66kf07EDD0OLTtwU62XzrK",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6674663c829ab09e4538bf00"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6674663c829ab09e4538bf01"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6674663c829ab09e4538bf02"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6674663c829ab09e4538bf03"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-06-20T17:26:20.849Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-20T17:26:20.849Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6679a4a6829ab09e453ac2b4"
+  },
+  "firstName": "Roy",
+  "lastName": "Omido",
+  "username": "user_842971",
+  "phoneNumber": null,
+  "email": "roy888otieno@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocI3OUuE_FXpgk6PqJMqDmOpJtLV1x5bwZOyDTbL4fv7KXFAjuIe=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$kPTAbPFy611HtFdjxRJSxOH3KH0yKnPEWDz0Xypf8I7nP9.VTAwky",
+  "googleUserID": "$2b$10$kPTAbPFy611HtFdjxRJSxOH3KH0yKnPEWDz0Xypf8I7nP9.VTAwky",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6679a4a6829ab09e453ac2b5"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6679a4a6829ab09e453ac2b6"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6679a4a6829ab09e453ac2b7"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6679a4a6829ab09e453ac2b8"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-06-24T16:53:58.954Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-24T16:53:58.954Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "667c57da829ab09e453c2d84"
+  },
+  "firstName": "Victor",
+  "lastName": "Kiru",
+  "username": "user_842971",
+  "phoneNumber": null,
+  "email": "kiruvictor24@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIp2uKtxzwKvT9bAtjA__1X9SxNlzgEF1cP_S0n2Ozh4Ly80g=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$v0Rvvu5q0.2Mvm1YKTbKwefc8GwgnEi.GJHjfS4yj6Sms2qflsaXS",
+  "googleUserID": "$2b$10$v0Rvvu5q0.2Mvm1YKTbKwefc8GwgnEi.GJHjfS4yj6Sms2qflsaXS",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667c57da829ab09e453c2d85"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667c57da829ab09e453c2d86"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667c57da829ab09e453c2d87"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667c57da829ab09e453c2d88"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-06-26T18:03:06.446Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-26T18:03:06.446Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "667ea3294e04ef71c1f8cf75"
+  },
+  "firstName": "Elvis",
+  "lastName": "Chirchir",
+  "username": "user_483028",
+  "phoneNumber": {
+    "$numberLong": "254790544649"
+  },
+  "email": "elvischirchir98@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJdiflJ-Pwh0rMuU0vBRO7TxU36ZFR36J-gudCN2gac46xWqg=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$GjAiw2b5fMuNyybw9T5d/eEkbBxQA.eVGxDYJtX6hWChdH9rb8Pie",
+  "googleUserID": "$2b$10$GjAiw2b5fMuNyybw9T5d/eEkbBxQA.eVGxDYJtX6hWChdH9rb8Pie",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667ea3294e04ef71c1f8cf76"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667ea3294e04ef71c1f8cf77"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667ea3294e04ef71c1f8cf78"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "667ea3294e04ef71c1f8cf79"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-06-28T11:48:57.128Z"
+  },
+  "updatedAt": {
+    "$date": "2024-06-28T11:49:20.175Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "668c269bb75128ba094d5ece"
+  },
+  "firstName": "Blair",
+  "lastName": "ᴍᴏᴍɪɢɪ",
+  "username": "user_340404",
+  "phoneNumber": null,
+  "email": "blairmomigi@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKEM17k1mIHCYAHgM65cXEWWobCBZ_fHpgP2DbpaSAa5H0u70w=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$619lamoxAEhbq4FvaPhXIOejo41bVDNHli4gBx53UMUTuijlPvZ7.",
+  "googleUserID": "$2b$10$619lamoxAEhbq4FvaPhXIOejo41bVDNHli4gBx53UMUTuijlPvZ7.",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "668c269bb75128ba094d5ecf"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "668c269bb75128ba094d5ed0"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "668c269bb75128ba094d5ed1"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "668c269bb75128ba094d5ed2"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-07-08T17:49:15.748Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-08T17:49:15.748Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6697d0fbb75128ba094f4bde"
+  },
+  "firstName": "Sylvia ",
+  "lastName": "Mwangi ",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254727941329"
+  },
+  "email": "sylmwas123@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$/0CAqeCBtXLRlNUBfARLmeYRS18yfxXRjkNzF8sBGZLsTf6F0XDXq",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697d0fbb75128ba094f4bdf"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697d0fbb75128ba094f4be0"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697d0fbb75128ba094f4be1"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697d0fbb75128ba094f4be2"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-07-17T14:11:07.129Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-17T14:11:22.350Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6697d1afb75128ba094f4c15"
+  },
+  "firstName": "Luo",
+  "lastName": "Kingpin",
+  "username": "user_340404",
+  "phoneNumber": null,
+  "email": "isaac.tingo@jubileekenya.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$Nz4qXEVJ0rjIRtm5FYlr0.qx3VHUqKaiI6vEEf/ixSbgnRYhWU4FS",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697d1afb75128ba094f4c16"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697d1afb75128ba094f4c17"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697d1afb75128ba094f4c18"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697d1afb75128ba094f4c19"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-07-17T14:14:07.715Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-17T14:14:07.715Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6697f64fb75128ba094f56e2"
+  },
+  "firstName": "Leave me",
+  "lastName": "Alone",
+  "username": "user_340404",
+  "phoneNumber": null,
+  "email": "tashneema70@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJuC4DumSINKc_MBsq065o9RaCkN285-4QW7rJaLgyDwcSkHw=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$X1iSkKg8tr646OOF9XT4RueD23HkqlyOCc.3zffkAFhcGxAmnZc6G",
+  "googleUserID": "$2b$10$X1iSkKg8tr646OOF9XT4RueD23HkqlyOCc.3zffkAFhcGxAmnZc6G",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697f64fb75128ba094f56e3"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697f64fb75128ba094f56e4"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697f64fb75128ba094f56e5"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "6697f64fb75128ba094f56e6"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-07-17T16:50:23.994Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-17T16:50:23.994Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "669b39feb75128ba094fee7b"
+  },
+  "firstName": "Tarequr",
+  "lastName": "Rahman",
+  "username": "user_340404",
+  "phoneNumber": null,
+  "email": "tareqrahman22@icloud.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$s0jTU4AmyU0PR0AERqKKWO3Cc.N14Nn/wzXs1cPNDQdEL/9/2AQne",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "669b39feb75128ba094fee7c"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "669b39feb75128ba094fee7d"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "669b39feb75128ba094fee7e"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "669b39feb75128ba094fee7f"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-07-20T04:15:58.680Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-20T04:15:58.680Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "669e81d4b75128ba09507e79"
+  },
+  "firstName": "Arafat",
+  "lastName": "Mohammed",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254791557875"
+  },
+  "email": "arafatmohammed662@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJPN5Xd9YsDuHxpZxf9gdPbmOwKrWcoRuTYnMg2o_5B73gAXQeg=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$BjVLoXESdq93ZU79varx9.GY6/DettRwrsQoRIIhewgof9Zo6WToa",
+  "googleUserID": "$2b$10$BjVLoXESdq93ZU79varx9.GY6/DettRwrsQoRIIhewgof9Zo6WToa",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "669e81d4b75128ba09507e7a"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "669e81d4b75128ba09507e7b"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "669e81d4b75128ba09507e7c"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "669e81d4b75128ba09507e7d"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-07-22T15:59:16.332Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-23T04:47:24.298Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66a1fd05b75128ba0951001c"
+  },
+  "firstName": "Jason",
+  "lastName": "Ndirangu",
+  "username": "user_340404",
+  "phoneNumber": null,
+  "email": "jndirangu@outlook.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$GbiAoWj9/OrvIqYUJgnqJ.qReSs.l1NOFWFIH4xxCsmxun64g2QCC",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66a1fd05b75128ba0951001d"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66a1fd05b75128ba0951001e"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66a1fd05b75128ba0951001f"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66a1fd05b75128ba09510020"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-07-25T07:21:41.670Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-25T07:21:41.670Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66a38956b75128ba09515365"
+  },
+  "firstName": "Byron",
+  "lastName": "Ogoti",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254758454399"
+  },
+  "email": "byronogoti@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$pIsTCRyd9AGii79iP84iFe3wzhgXYcV/DE7GWv7dJGaK7rc4nofHO",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66a38956b75128ba09515366"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66a38956b75128ba09515367"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66a38956b75128ba09515368"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66a38956b75128ba09515369"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-07-26T11:32:38.706Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-26T11:33:20.134Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66aa065bb75128ba09537557"
+  },
+  "firstName": "Prince ",
+  "lastName": "Onyonje",
+  "username": "user_340404",
+  "phoneNumber": null,
+  "email": "princetoodif@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$iOt/DqgR7nUi3JnGDEfbiOXFDvac.DS63kKAMjvGlPlqRMmq.4/Jy",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66aa065bb75128ba09537558"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66aa065bb75128ba09537559"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66aa065bb75128ba0953755a"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66aa065bb75128ba0953755b"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-07-31T09:39:39.405Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-31T09:39:39.405Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66aa9228b75128ba0953be3b"
+  },
+  "firstName": "Peter",
+  "lastName": "Nganga",
+  "username": "user_340404",
+  "phoneNumber": null,
+  "email": "ngangapeter064@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJ5Xr-9JSI1UtSFUqn56TR1SFak4QGuRG3877fIJ__wOADUpw=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$q/EG/Psq2st7eIq2APcjuuSHpgDxqveg0khAuslP0BWEQWFQbJhV.",
+  "googleUserID": "$2b$10$q/EG/Psq2st7eIq2APcjuuSHpgDxqveg0khAuslP0BWEQWFQbJhV.",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66aa9228b75128ba0953be3c"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66aa9228b75128ba0953be3d"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66aa9228b75128ba0953be3e"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66aa9228b75128ba0953be3f"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-07-31T19:36:08.338Z"
+  },
+  "updatedAt": {
+    "$date": "2024-07-31T19:36:08.338Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ab21b4b75128ba0953e267"
+  },
+  "firstName": "Jovan",
+  "lastName": "Hunk",
+  "username": "user_340404",
+  "phoneNumber": null,
+  "email": "wasolojovan@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocI1qJiSeKskvmqaYIJQ2bbPdNTUS7PukInP4SOWtDk5k7GHPHHnXw=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$547p4eKd4prmwRySKiOONe1D8fSHQmfQPXTB3A2QGY.An7Pmgd.52",
+  "googleUserID": "$2b$10$547p4eKd4prmwRySKiOONe1D8fSHQmfQPXTB3A2QGY.An7Pmgd.52",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab21b4b75128ba0953e268"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab21b4b75128ba0953e269"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab21b4b75128ba0953e26a"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab21b4b75128ba0953e26b"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-01T05:48:36.160Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-01T05:48:36.160Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ab65c4b75128ba0953f823"
+  },
+  "firstName": "Collins ",
+  "lastName": "Kipkorir",
+  "username": "user_340404",
+  "phoneNumber": null,
+  "email": "kipcollins1307@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$eb3OVgM3b4ttkOJtsXwOwOWVpw9DECySGg686mNStkZODwjyAMFLi",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab65c4b75128ba0953f824"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab65c4b75128ba0953f825"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab65c4b75128ba0953f826"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab65c4b75128ba0953f827"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-01T10:39:00.903Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-01T10:39:00.903Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ab683cb75128ba0953fcd4"
+  },
+  "firstName": "Stacy",
+  "lastName": "Gesare",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254714200408"
+  },
+  "email": "acygesare@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocK8iFfXHboo-ZztXrzDOE7-Fh5B0ZFOx-VCHeLyphpU_aHw2A=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$k7DSVtvFM9qKmpu1OSYhOO53fbrgeNITeavL28r.zXUTY2RPSr2oC",
+  "googleUserID": "$2b$10$k7DSVtvFM9qKmpu1OSYhOO53fbrgeNITeavL28r.zXUTY2RPSr2oC",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab683cb75128ba0953fcd5"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab683cb75128ba0953fcd6"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab683cb75128ba0953fcd7"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ab683cb75128ba0953fcd8"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-01T10:49:32.108Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-01T18:27:34.013Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66abec2ab75128ba095441d5"
+  },
+  "firstName": "Robaa",
+  "lastName": "Luciani",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254769299319"
+  },
+  "email": "robertmumo11@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$azjn./eaN0DkNGkSAN/EpukBtMSxNAyf/lNJMu3EvretopSJDxTMO",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66abec2ab75128ba095441d6"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66abec2ab75128ba095441d7"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66abec2ab75128ba095441d8"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66abec2ab75128ba095441d9"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-01T20:12:26.359Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-01T20:12:54.990Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ac9a75b75128ba0954702b"
+  },
+  "firstName": "wasike",
+  "lastName": "edward",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254798618523"
+  },
+  "email": "wasiedward33@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIAqU3XyMR8OJRZ46sx73hl7RR0unKa08CflURWI8vz51Z1gg=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$G9kpR384Gx1HyC37bPdWNOc5Pbh/lZNZyyzQrm3dWz.0XiJVjlmNO",
+  "googleUserID": "$2b$10$G9kpR384Gx1HyC37bPdWNOc5Pbh/lZNZyyzQrm3dWz.0XiJVjlmNO",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ac9a75b75128ba0954702c"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ac9a75b75128ba0954702d"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ac9a75b75128ba0954702e"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ac9a75b75128ba0954702f"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-02T08:36:05.987Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-02T08:38:19.782Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66accb78b75128ba0954867e"
+  },
+  "firstName": "Christyan",
+  "lastName": "Karanja",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254708598909"
+  },
+  "email": "karanjachristyanv1@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$4Lsmx1697P2q1KKllm0dl.5YOgASVD4df78iqLwuz0/8KfHtE.G.6",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66accb78b75128ba0954867f"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66accb78b75128ba09548680"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66accb78b75128ba09548681"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66accb78b75128ba09548682"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-02T12:05:12.377Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-02T12:05:41.952Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ad2d1bb75128ba0954aacd"
+  },
+  "firstName": "russell",
+  "lastName": "ofafa",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254745158226"
+  },
+  "email": "russellofafa933@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKfNccCJM4Pxw69toeJ_Hb3w7Oj3M4TKYo0RK8LfSyd8cBn6QJ_=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$79rOMpUFWOYO4LnUQ.yhaOJbGDP/ZVrK3KmfFpJ7Ys3e2jRA8usLq",
+  "googleUserID": "$2b$10$79rOMpUFWOYO4LnUQ.yhaOJbGDP/ZVrK3KmfFpJ7Ys3e2jRA8usLq",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ad2d1bb75128ba0954aace"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ad2d1bb75128ba0954aacf"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ad2d1bb75128ba0954aad0"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ad2d1bb75128ba0954aad1"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-02T19:01:47.245Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-02T19:02:27.202Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66adfabfb75128ba0954df12"
+  },
+  "firstName": "celline",
+  "lastName": "awuor",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254798254724"
+  },
+  "email": "cellineawuor27@yahoo.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$1k7Pi4ykMVzr7/kCBF5lVu52ksFufStPXeakJTHOorLhOuKgKrfXS",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66adfabfb75128ba0954df13"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66adfabfb75128ba0954df14"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66adfabfb75128ba0954df15"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66adfabfb75128ba0954df16"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-03T09:39:11.215Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-03T09:41:18.384Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ae3cbcb75128ba0954faec"
+  },
+  "firstName": "Liam",
+  "lastName": "Opiayo",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254796500567"
+  },
+  "email": "opisliam07@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$TxUS43eIvvj7Ah5DY0AOc.nP6Ez8DkWJFAFhpGg2OmYX5dF7TKD4C",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ae3cbcb75128ba0954faed"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ae3cbcb75128ba0954faee"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ae3cbcb75128ba0954faef"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ae3cbcb75128ba0954faf0"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-03T14:20:44.195Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-03T15:42:00.957Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66afd1f6b75128ba09557b94"
+  },
+  "firstName": "Denzel",
+  "lastName": "Gitau",
+  "username": "user_340404",
+  "phoneNumber": {
+    "$numberLong": "254794865177"
+  },
+  "email": "denzelragoi@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$mVKZsDC8dECxVLPbRWm3Z.4j2bN/mAde0aeoVisL.SNOnxD1WINhe",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66afd1f6b75128ba09557b95"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66afd1f6b75128ba09557b96"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66afd1f6b75128ba09557b97"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66afd1f6b75128ba09557b98"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-04T19:09:42.803Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-04T19:09:58.873Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66b1e206494c99212d5f132e"
+  },
+  "firstName": "Dinah ",
+  "lastName": "Gichohu ",
+  "username": "user_968818",
+  "phoneNumber": {
+    "$numberLong": "254716888459"
+  },
+  "email": "dinahgichohu@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$FZWh.LyY5cI6pqJA/Gh6fOG/9iQkc88jlTvMJeii6yBmlnI9jOcCy",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b1e206494c99212d5f132f"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b1e206494c99212d5f1330"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b1e206494c99212d5f1331"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b1e206494c99212d5f1332"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-06T08:42:46.998Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-06T08:44:32.693Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66b32f47494c99212d5f4c75"
+  },
+  "firstName": "Ray ",
+  "lastName": "Silva ",
+  "username": "user_968818",
+  "phoneNumber": null,
+  "email": "silvanusraymond9@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$dKf7uoJltd7PNlDeCaladuYa9LnO2EtiJ6q0st6ryeupTCrfZZK3a",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b32f47494c99212d5f4c76"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b32f47494c99212d5f4c77"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b32f47494c99212d5f4c78"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b32f47494c99212d5f4c79"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-07T08:24:39.127Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-07T08:24:39.127Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66b3497e494c99212d5f56b7"
+  },
+  "firstName": "Mark ",
+  "lastName": "Chege ",
+  "username": "user_968818",
+  "phoneNumber": {
+    "$numberLong": "254745752557"
+  },
+  "email": "markchege4418@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$igSzMHy98kECeAy3Zbsjbu.HloGu4AS3W9V/WR0VTi311l2oDHrY.",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b3497e494c99212d5f56b8"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b3497e494c99212d5f56b9"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b3497e494c99212d5f56ba"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66b3497e494c99212d5f56bb"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-07T10:16:30.512Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-08T10:46:49.287Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66bb78d0007a8b32eb8a16cb"
+  },
+  "firstName": "Valentijn",
+  "lastName": "TV",
+  "username": "user_291784",
+  "phoneNumber": null,
+  "email": "dutchvalla@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLnfwfEDn3gDf-vlFcoJD8nn4mNYAooI-WfteE2rvZZf71R4bw=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$KkN77xatv1kqkTZeNwQYUeQBzrPNvqVHJS3Ejf8Lqsn9PB6XKNoAq",
+  "googleUserID": "$2b$10$KkN77xatv1kqkTZeNwQYUeQBzrPNvqVHJS3Ejf8Lqsn9PB6XKNoAq",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66bb78d0007a8b32eb8a16cc"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66bb78d0007a8b32eb8a16cd"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66bb78d0007a8b32eb8a16ce"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66bb78d0007a8b32eb8a16cf"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-13T15:16:32.762Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-13T15:16:32.762Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66bf0c72007a8b32eb8aa557"
+  },
+  "firstName": "Kam",
+  "lastName": "Und Mark",
+  "username": "user_291784",
+  "phoneNumber": {
+    "$numberLong": "254112187010"
+  },
+  "email": "trevorkariuki141@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocK0ZuqdFr5xZpX6-23vTgPLLfmQLcFe_Wi918ERS9SOSmJQqvA=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$rOEOIGJ1r58DHZ3JTqxa6O8kNKP8du2URyavlQLPCbjN0jaEx0E1G",
+  "googleUserID": "$2b$10$rOEOIGJ1r58DHZ3JTqxa6O8kNKP8du2URyavlQLPCbjN0jaEx0E1G",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66bf0c72007a8b32eb8aa558"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66bf0c72007a8b32eb8aa559"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66bf0c72007a8b32eb8aa55a"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66bf0c72007a8b32eb8aa55b"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-16T08:23:14.534Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-16T08:23:39.218Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66c34cc7007a8b32eb8b83c2"
+  },
+  "firstName": "Pishon ",
+  "lastName": "Kaburu ",
+  "username": "user_291784",
+  "phoneNumber": null,
+  "email": "pisionisabela@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$UxvUuSAo9dI7Hsta7rvvpOoPnsnHh6tEoi5z0xu38aDsxn6sPm6/S",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c34cc7007a8b32eb8b83c3"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c34cc7007a8b32eb8b83c4"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c34cc7007a8b32eb8b83c5"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c34cc7007a8b32eb8b83c6"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-19T13:46:47.391Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-19T13:46:47.391Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66c5a349007a8b32eb8bdbb5"
+  },
+  "firstName": "Wambui",
+  "lastName": "Ndungu ",
+  "username": "user_291784",
+  "phoneNumber": {
+    "$numberLong": "254742846216"
+  },
+  "email": "bobownk4@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$S7EdOFDQQ5SSLBWOKbJ/TOcZs0zVX0e51MJe.pk55JVggVQEAi6Ru",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c5a349007a8b32eb8bdbb6"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c5a349007a8b32eb8bdbb7"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c5a349007a8b32eb8bdbb8"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c5a349007a8b32eb8bdbb9"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-21T08:20:25.463Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-21T08:20:47.153Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66c7032dba51e87ee41dd9a3"
+  },
+  "firstName": "Ngugi",
+  "lastName": "Chessinah",
+  "username": "user_994734",
+  "phoneNumber": {
+    "$numberLong": "254718444001"
+  },
+  "email": "03ngugi@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJQDdR-WbcVeU6owHosgDiQI5G2EnumkgJ-h1aFtra6nwAXyA=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$aoXiJ0a6V7tEoCkIUrFOTeAKifN3tBluqMkd2ogjPdpnUs9D3enXy",
+  "googleUserID": "$2b$10$aoXiJ0a6V7tEoCkIUrFOTeAKifN3tBluqMkd2ogjPdpnUs9D3enXy",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c7032dba51e87ee41dd9a4"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c7032dba51e87ee41dd9a5"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c7032dba51e87ee41dd9a6"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c7032dba51e87ee41dd9a7"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-22T09:21:49.371Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-22T11:50:12.508Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66c76129ba51e87ee41df2ce"
+  },
+  "firstName": "Joshua",
+  "lastName": "Wachira",
+  "username": "user_994734",
+  "phoneNumber": {
+    "$numberLong": "254701641911"
+  },
+  "email": "wachirajosh47@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJCQNVAiLwoNc3U9Zgr-YKr_WXv81WvIIba4kw44fDzWa2YvA3_=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$QLeyjRCbr14pRZHW.WBtv.agvs7dEJ5fHm9rbk/OQnZYwlkag8u8a",
+  "googleUserID": "$2b$10$QLeyjRCbr14pRZHW.WBtv.agvs7dEJ5fHm9rbk/OQnZYwlkag8u8a",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c76129ba51e87ee41df2cf"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c76129ba51e87ee41df2d0"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c76129ba51e87ee41df2d1"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66c76129ba51e87ee41df2d2"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-22T16:02:49.237Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-22T16:03:38.525Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66d02c87ba51e87ee41f4b4f"
+  },
+  "firstName": "Alfan",
+  "lastName": "mutegi",
+  "username": "user_994734",
+  "phoneNumber": {
+    "$numberLong": "254745867380"
+  },
+  "email": "shimran.mutegi@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$E2mLocs3C4rBtI1VUV4/0uhb9esvdJbOhycz/lh8wUCqi/3xyONRC",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d02c87ba51e87ee41f4b50"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d02c87ba51e87ee41f4b51"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d02c87ba51e87ee41f4b52"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d02c87ba51e87ee41f4b53"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-29T08:08:39.549Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-29T08:09:00.970Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66d063ddba51e87ee41f537b"
+  },
+  "firstName": "Zipporah ",
+  "lastName": "Obiero ",
+  "username": "user_994734",
+  "phoneNumber": {
+    "$numberLong": "254758557312"
+  },
+  "email": "obierozipporah28@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$TiRAAAMBmbx1vX5RvCPjMejBI4u/WT/CZEuxhEOhJ0RNg/SPkQyZ.",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d063ddba51e87ee41f537c"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d063ddba51e87ee41f537d"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d063ddba51e87ee41f537e"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d063ddba51e87ee41f537f"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-29T12:04:45.733Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-29T12:05:11.259Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66d10502ba51e87ee41f7b23"
+  },
+  "firstName": "Don",
+  "lastName": "TT ",
+  "username": "user_994734",
+  "phoneNumber": null,
+  "email": "donatat1203@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$mDSEbuQmTPTJSLSRi/2Yz.QpMT.yIfgFGKB3B9H1GE5Zs2ICYt2.W",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d10502ba51e87ee41f7b24"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d10502ba51e87ee41f7b25"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d10502ba51e87ee41f7b26"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d10502ba51e87ee41f7b27"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-08-29T23:32:18.258Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-29T23:32:18.258Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66d403a6ba51e87ee41ff056"
+  },
+  "firstName": "Larvan ",
+  "lastName": "Jepkosgei ",
+  "username": "user_994734",
+  "phoneNumber": {
+    "$numberLong": "254111266884"
+  },
+  "email": "tuweilarvan9@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$4GrFG7ty0a0PCOrxPBcFW.o1ZkaQWar1Irf5Lou/coOLTZaDOK0pK",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d403a6ba51e87ee41ff057"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d403a6ba51e87ee41ff058"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d403a6ba51e87ee41ff059"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d403a6ba51e87ee41ff05a"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-09-01T06:03:18.214Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-01T06:03:38.617Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66d9c2b3ba51e87ee420a6e4"
+  },
+  "firstName": "Jensen ",
+  "lastName": "Omondi",
+  "username": "user_994734",
+  "phoneNumber": {
+    "$numberLong": "254784147430"
+  },
+  "email": "jensenomondi10@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$GJLuNgY7oo92uS4C.Pj.5.cZRyeMSYozBk.QwbOb/liZ6oFd/DckO",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d9c2b3ba51e87ee420a6e5"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d9c2b3ba51e87ee420a6e6"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d9c2b3ba51e87ee420a6e7"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66d9c2b3ba51e87ee420a6e8"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-09-05T14:39:47.392Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-05T14:40:08.824Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66dab68dba51e87ee420c932"
+  },
+  "firstName": "Meshach ",
+  "lastName": "Mwenda",
+  "username": "user_994734",
+  "phoneNumber": {
+    "$numberLong": "254798021042"
+  },
+  "email": "mwendameshach@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$BdcSdg1TuXj/oe.MXzWCTuiiV/SR2auTs1mCez/N4Jrg5GYQy2JaW",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66dab68dba51e87ee420c933"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66dab68dba51e87ee420c934"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66dab68dba51e87ee420c935"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66dab68dba51e87ee420c936"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-09-06T08:00:13.481Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-06T08:00:46.550Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66e120d3ba51e87ee4218c9c"
+  },
+  "firstName": "Ray",
+  "lastName": "Chengole",
+  "username": "user_994734",
+  "phoneNumber": {
+    "$numberLong": "254700775732"
+  },
+  "email": "raychengole97@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLhl91SWYXeoWi8_Nu8JNCEgwkv-tnIxqxhO1xTHHrF5M1GbMZx=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$aQvkLkO217odJLcJnU9Zxe8lvv6Qu4uTe9cOP79bPHW.CCQvniSNq",
+  "googleUserID": "$2b$10$aQvkLkO217odJLcJnU9Zxe8lvv6Qu4uTe9cOP79bPHW.CCQvniSNq",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66e120d3ba51e87ee4218c9d"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66e120d3ba51e87ee4218c9e"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66e120d3ba51e87ee4218c9f"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66e120d3ba51e87ee4218ca0"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-09-11T04:47:15.536Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-11T04:47:36.820Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66e9d16dba51e87ee422bbca"
+  },
+  "firstName": "Muchiri",
+  "lastName": "Morgan",
+  "username": "user_994734",
+  "phoneNumber": {
+    "$numberLong": "254706570357"
+  },
+  "email": "muchirimorgan5@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$dUOfGGM.f58sZ6g8biOP2eR.aMjLfHiucvNgGoMdIVJzPZWaOzc9u",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66e9d16dba51e87ee422bbcb"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66e9d16dba51e87ee422bbcc"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66e9d16dba51e87ee422bbcd"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66e9d16dba51e87ee422bbce"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-09-17T18:58:53.146Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-17T19:00:34.052Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66ec55f5ba51e87ee42309a2"
+  },
+  "firstName": "Cynthia",
+  "lastName": "Muiruri",
+  "username": "user_994734",
+  "phoneNumber": null,
+  "email": "muiruricynthiaaa@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": null,
+  "roleID": "regularUser",
+  "password": "$2b$10$z4.JNI69DuniUNJ88v9zYelW5It58uO/wZlHRob3sRIAVqUHGlM6G",
+  "googleUserID": null,
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ec55f5ba51e87ee42309a3"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ec55f5ba51e87ee42309a4"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ec55f5ba51e87ee42309a5"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66ec55f5ba51e87ee42309a6"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "emailPassword",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-09-19T16:48:53.815Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-19T16:48:53.815Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66eea14fba51e87ee42349a8"
+  },
+  "firstName": "Dylan",
+  "lastName": "Makanya",
+  "username": "user_994734",
+  "phoneNumber": null,
+  "email": "dylanmakanya@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocK_BHdVUHdf4SMDFLtYN77_gaS8EGQHOiaomdMlcqVXIszmOg=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$EB7t7E2PZB3Qet75U0VK.ep1wS3RCswqADXZFUY1XA8IAVvtX9fo6",
+  "googleUserID": "$2b$10$EB7t7E2PZB3Qet75U0VK.ep1wS3RCswqADXZFUY1XA8IAVvtX9fo6",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66eea14fba51e87ee42349a9"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66eea14fba51e87ee42349aa"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66eea14fba51e87ee42349ab"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66eea14fba51e87ee42349ac"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-09-21T10:34:55.204Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-21T10:34:55.204Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66efbad3ba51e87ee42368ec"
+  },
+  "firstName": "Debarl",
+  "lastName": "Asabe",
+  "username": "user_994734",
+  "phoneNumber": null,
+  "email": "asabedebarl@gmail.com",
+  "emailVerified": false,
+  "phoneVerified": false,
+  "profilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIxkEJkeJPIQYlvX2JdIxmuvP3ksuv5axdf1KJQTd-0ZmAW7g=s96-c",
+  "roleID": "regularUser",
+  "password": "$2b$10$IiLlvGZ3V8BDla5uIsK/a.vmsj0LAs6c3FsAP7AMyJo2AWL8gbjoq",
+  "googleUserID": "$2b$10$IiLlvGZ3V8BDla5uIsK/a.vmsj0LAs6c3FsAP7AMyJo2AWL8gbjoq",
+  "status": 3,
+  "premium": null,
+  "verified": null,
+  "followers": [],
+  "locationName": null,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      null,
+      null
+    ]
+  },
+  "privacy": [
+    {
+      "aspect": "Message",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66efbad3ba51e87ee42368ed"
+      }
+    },
+    {
+      "aspect": "Posts",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66efbad3ba51e87ee42368ee"
+      }
+    },
+    {
+      "aspect": "Profile",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66efbad3ba51e87ee42368ef"
+      }
+    },
+    {
+      "aspect": "Comment",
+      "setting": "Public",
+      "_id": {
+        "$oid": "66efbad3ba51e87ee42368f0"
+      }
+    }
+  ],
+  "acceptedTerms": true,
+  "emailMarketing": true,
+  "loginMethod": "google",
+  "subscribedToNewsletter": true,
+  "createdAt": {
+    "$date": "2024-09-22T06:36:03.765Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-22T06:36:03.765Z"
+  },
+  "__v": 0
+}]

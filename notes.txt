@@ -1,0 +1,8 @@
+--------Reporting-------
+Yearly stats
+Monthly stats
+Weekly stats
+Daily stats
+
+Have a button that switches the time period
+Do computation

@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://cyclish.co.ke/sitemap.xml

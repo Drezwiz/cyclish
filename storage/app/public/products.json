@@ -1,0 +1,5302 @@
+[{
+  "_id": {
+    "$oid": "663874c37d923bc4227017ad"
+  },
+  "name": "Manchester City Etihad Airways Jersey",
+  "description": "Cotton manchester city jersey with the default Etihad Airways print. The default design comes in back with white prints but you can get the white and the cream design",
+  "slug": "manchester-city",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/70138d9d1562a6fcb5797c10fb73b81330e93e253636f6bbdf07c282da74e020",
+      "_id": {
+        "$oid": "663874c37d923bc4227017ae"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663874c37d923bc4227017af"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663874c37d923bc4227017b0"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3ce"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:12:19.735Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663875677d923bc4227017bb"
+  },
+  "name": "Manchester City X Anime Claws",
+  "description": "A unique intergration of the Etihad Airways Manchester City jersey with cute anime claws that makes it standout from your regular jersey.",
+  "slug": "manchester-city-x-anime-claws",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/abd10168e971c3e0576b7302fd77633c555bec5bb79ccead0a8939a839c5b972",
+      "_id": {
+        "$oid": "663875677d923bc4227017bc"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663875677d923bc4227017bd"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663875677d923bc4227017be"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 4,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3ce"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:15:03.306Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663875f07d923bc4227017c8"
+  },
+  "name": "Manchester City X Itachi Uchiha",
+  "description": "Having a blend of anime and football is the best thing we could do for you. Here we have Itachi Uchiha from Naruto animated series featured on our Manchester city custom jersey",
+  "slug": "manchester-city-x-itachi-uchiha",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/f24477b8d238fa762e77d660a40960214b8badcbab9fc18c72dbc9e699b16771",
+      "_id": {
+        "$oid": "663875f07d923bc4227017c9"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663875f07d923bc4227017ca"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663875f07d923bc4227017cb"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3ce"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:17:20.301Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663876657d923bc4227017d5"
+  },
+  "name": "Manchester City Anime Jersey",
+  "description": "You will never go wrong with the anime prints on your t-shirts and that's why we bring to you the Manchester city jersey with the custom anime prints on it",
+  "slug": "manchester-city-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/2f967388b8b0d8c2f805ce802cbdb2ee1da776b8912c5771aee95b8db2d441af",
+      "_id": {
+        "$oid": "663876657d923bc4227017d6"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663876657d923bc4227017d7"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663876657d923bc4227017d8"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 4,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3ce"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:19:17.763Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "6638772f7d923bc4227017e4"
+  },
+  "name": "Liverpool X Spiderman",
+  "description": "For our comics lovers, specifically spiderman, we have the custom liverpool spidey jersey that is among the coolest designs in our collection",
+  "slug": "liverpool-x-spiderman",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/7e93ef8db94231acab98f4fd8f06c32d9bc40376b3957ab259ec23ed866b0f66",
+      "_id": {
+        "$oid": "6638772f7d923bc4227017e5"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6638772f7d923bc4227017e6"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6638772f7d923bc4227017e7"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:22:39.398Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "6638794b7d923bc4227017f8"
+  },
+  "name": "Liverpool X Shi Garudita Seikatsu",
+  "description": "Custom made japanese print for our Liverpool jersey. Unique comfy cotton jersey to add to your collection",
+  "slug": "liverpool-x-shi-garudita-seikatsu",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/b01e9a276b4b00899f565eae9037401796ef29abf48c5b836ee25cd6e060bc22",
+      "_id": {
+        "$oid": "6638794b7d923bc4227017f9"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6638794b7d923bc4227017fa"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6638794b7d923bc4227017fb"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 5,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:31:39.928Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663879d57d923bc422701805"
+  },
+  "name": "Liverpool Carlsberg X Anime Claws",
+  "description": "Remember the Carlsberg era, we throw it back and custom make this amazing collection for you, add a little touch of anime to it and it's fantastic",
+  "slug": "liverpool-carlsberg-x-anime-claws",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/0a9eff908542fd250ac8519317063c9052016ea9f7c97bae46fdafc3b07ca34a",
+      "_id": {
+        "$oid": "663879d57d923bc422701806"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663879d57d923bc422701807"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663879d57d923bc422701808"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:33:57.464Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": [
+    {
+      "$oid": "6637839066c84da7f9c9078c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "66387a487d923bc422701812"
+  },
+  "name": "Liverpool Standard Chartered",
+  "description": "The basic liverpool jersey but make it black and white prints on it. Cotton high quality design that you should definitely add to your collection.",
+  "slug": "liverpool-standard-chartered",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/6c5a4a7046e633f8e20d5cd87d75e1d4eeb2e069ff79add55d11acad674788f7",
+      "_id": {
+        "$oid": "66387a487d923bc422701813"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66387a487d923bc422701814"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66387a487d923bc422701815"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:35:52.029Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66387b0a7d923bc422701821"
+  },
+  "name": "Liverpool Anime Jersey",
+  "description": "Even if you're not a fan of anime, we can all admit having those prints on jerseys are cool af. That's why bring you the amazing Liverpool jerseys with a cool anime prints on it",
+  "slug": "liverpool-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/182aa04e529a626f619170e0a5f7e930e848d0e32eaf40cdab832b993c09217c",
+      "_id": {
+        "$oid": "66387b0a7d923bc422701822"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66387b0a7d923bc422701823"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66387b0a7d923bc422701824"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:39:06.357Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66387ba17d923bc42270182e"
+  },
+  "name": "Manchester United X Anime Claws",
+  "description": "We have the old AON jersey with us but now make it cool, engrave anime claws on it, very unique and comfy, then you get the custom made Manchester United Anime Claws jersey",
+  "slug": "manchester-united-x-anime-claws",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/f1e85cabd9c0282d390b36288b16331a878158641a7e65be9180765d2294c818",
+      "_id": {
+        "$oid": "66387ba17d923bc42270182f"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66387ba17d923bc422701830"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66387ba17d923bc422701831"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 5,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d0"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:41:37.863Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66387c4d7d923bc42270183c"
+  },
+  "name": "Manchester United AON Jersey",
+  "description": "This is just a basic Manchester United jersey with the old AON prints on it. It's nice to throw it back once in a while. Don't misquote us 😹",
+  "slug": "manchester-united-aon-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/f289c75bcfcbb8764843ac3c99e9e7e78aa151d21a8ee308c4c71a9a191a3953",
+      "_id": {
+        "$oid": "66387c4d7d923bc42270183d"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66387c4d7d923bc42270183e"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66387c4d7d923bc42270183f"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d0"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:44:29.710Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66387d157d923bc42270184a"
+  },
+  "name": "Manchester United Anime Jersey",
+  "description": "We take the Manchester United logo, adidas logo and add our very own custom made anime print to bring you a unique blend of anime and football",
+  "slug": "manchester-united-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/166ad5987efee06d5347f2b3bcfb02723078984f5c71e2d899ea15e6e879ac61",
+      "_id": {
+        "$oid": "66387d157d923bc42270184b"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66387d157d923bc42270184c"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66387d157d923bc42270184d"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d0"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:47:49.629Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66387dab7d923bc422701858"
+  },
+  "name": "Barcelona Basic Jersey",
+  "description": "No maater how simple a design could be, we always find a way to make it unique and classy. We bring to you our amazing Barcelona jersey in black and white prints on it including the logo",
+  "slug": "barcelona-basic-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/02c9d56ed78262ffae307efd0962b81d8ea215b324bcbbcdd5de1fa9fb73f1ab",
+      "_id": {
+        "$oid": "66387dab7d923bc422701859"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66387dab7d923bc42270185a"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66387dab7d923bc42270185b"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3cf"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:50:19.731Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66387e317d923bc422701865"
+  },
+  "name": "Barcelona X Itachi Uchiha",
+  "description": "Simple comfy cotton jersey with anime print. Here is a barcelona anime jersey that you can get at our Nairobi store. We bring you Itachi Uchiha featured on our Barcelona custom jersey",
+  "slug": "barcelona-x-itachi-uchiha",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/410fef7e6a4b86fd6d4d18471c86a631de591cac0db8c03ec82889ab580cdfb6",
+      "_id": {
+        "$oid": "66387e317d923bc422701866"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66387e317d923bc422701867"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66387e317d923bc422701868"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3cf"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:52:33.841Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66387f327d923bc422701874"
+  },
+  "name": "Barcelona X Monkey D. Luffy",
+  "description": "We have One Piece character Monkey D. Luffy aka Straw Hat Luffy on our Barcelona Custom jersey that you can get at Cyclish in Nairobi. This is a unique blend of anime and football and you should definitely add this to your collection",
+  "slug": "barcelona-x-monkey-d-luffy",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/dfe145e828c662895157db01ffd3b9545b208201037ff1fc4608249b7194f904",
+      "_id": {
+        "$oid": "66387f327d923bc422701875"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66387f327d923bc422701876"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66387f327d923bc422701877"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3cf"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:56:50.278Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66387fcc7d923bc422701882"
+  },
+  "name": "Real Madrid X Itachi Uchiha",
+  "description": "One of our best characters from the Naruto animated series, Itachi Uchiha. Custom made Real Madrid jersey with anime print that you can get at Cyclish",
+  "slug": "real-madrid-x-itachi-uchiha",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/a8315874a6616b6f5b2060d3b91a16a217ac76a6be36fd830fd00ddd543462b4",
+      "_id": {
+        "$oid": "66387fcc7d923bc422701883"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66387fcc7d923bc422701884"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66387fcc7d923bc422701885"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d2"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T06:59:24.379Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663880567d923bc42270188f"
+  },
+  "name": "Real Madrid X Anime Claws",
+  "description": "Most of our jerseys have this anime claw print on them because they all look cool. We now have the real madrid anime claw custom jersey that you can get at our Custom Jerseys Nairobi, Kenya store",
+  "slug": "real-madrid-x-anime-claws",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/c04c900e29e30de7334ab7589e063707aa85de8299296e59d0de8eabd020f9c0",
+      "_id": {
+        "$oid": "663880567d923bc422701890"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663880567d923bc422701891"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663880567d923bc422701892"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 4,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d2"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T07:01:42.015Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663882327d923bc4227018a1"
+  },
+  "name": "Real Madrid Jersey",
+  "description": "We have the normal Real Madrid Fly emirates Jersey at our Custom Jerseys Nairobi Kenya Store that you should definitely have in your collection. The T-shirts are cotton and comfy available in all sizes",
+  "slug": "real-madrid-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/83a4c962e7ad2d07ae85263b81666c701f38241a32d20cf56bbbdffe73c4a984",
+      "_id": {
+        "$oid": "663882327d923bc4227018a2"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663882327d923bc4227018a3"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663882327d923bc4227018a4"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 5,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d2"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T07:09:38.066Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663883027d923bc4227018b0"
+  },
+  "name": "Arsenal O2 Anime Claws Jersey",
+  "description": "You remember the Arsenal O2 Jersey? We bring it to you but we make it unique comfy and stylish. We've added anime prints on it for it to standout and we did not miss. You can get this awesome t-shirt at Cyclish, Nairobi Shop",
+  "slug": "arsenal-o2-anime-claws-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/7e487749c5709c36469d3170c264884baa43add2628acd6b3df9dde48d4d2866",
+      "_id": {
+        "$oid": "663883027d923bc4227018b1"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663883027d923bc4227018b2"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663883027d923bc4227018b3"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d1"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T07:13:06.966Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "6638839c7d923bc4227018bd"
+  },
+  "name": "Arsenal Fly Emirates Jersey",
+  "description": "Sometimes we try being basic but we can't handle it 😹 . That's why we bring you the amazing Fly emirates Arsenal jersey in black and add some white prints on it.",
+  "slug": "arsenal-fly-emirates-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/71bd83ed36f27add5a06a46e6b5a79c6652837e3a7185da8cdddf24cfa2fc7d2",
+      "_id": {
+        "$oid": "6638839c7d923bc4227018be"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6638839c7d923bc4227018bf"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6638839c7d923bc4227018c0"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 5,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d1"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T07:15:40.110Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "6638841d7d923bc4227018ca"
+  },
+  "name": "Arsenal Anime Jersey",
+  "description": "This is a cool Arsenal jersey with a cool anime print on it sold by the cool Cyclish that you can get a t a cool price. Everything is automated so just proceed to checkout and enjoy our services and products",
+  "slug": "arsenal-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/d80bbc0d0f2705787c318b3ae48798951b19b757b6da89a5b2e5ec6d99b63333",
+      "_id": {
+        "$oid": "6638841d7d923bc4227018cb"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6638841d7d923bc4227018cc"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6638841d7d923bc4227018cd"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d1"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T07:17:49.599Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663884947d923bc4227018d7"
+  },
+  "name": "Chelsea Anime Jersey",
+  "description": "This is a cool Chelsea jersey with a cool anime print on it sold by the cool Cyclish that you can get a t a cool price. Everything is automated so just proceed to checkout and enjoy our services and products",
+  "slug": "chelsea-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/6aff555e62e9b64df08025efcbdff4c05ac38b1ea3eb0397c3de82b506dcc216",
+      "_id": {
+        "$oid": "663884947d923bc4227018d8"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663884947d923bc4227018d9"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663884947d923bc4227018da"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d5"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T07:19:48.171Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663885327d923bc4227018e5"
+  },
+  "name": "Chelsea Samsung X Anime Claws",
+  "description": "Old is gold, that's why we bring back the Samsung jersey but add a touch of uniqueness to it by having amazing claws on our custom made jersey that you can purchase at Custom Jerseys Nairobi, Kenya",
+  "slug": "chelsea-samsung-x-anime-claws",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/d7e4a0439d558b3b125e0875adc46a8f8b97cfa85bb80c55794e2935605a00bb",
+      "_id": {
+        "$oid": "663885327d923bc4227018e6"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663885327d923bc4227018e7"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663885327d923bc4227018e8"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d5"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T07:22:26.887Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663885aa7d923bc4227018f2"
+  },
+  "name": "Chelsea Infinite Athlete Jersey",
+  "description": "We have our basic Chelsea Infinite Athlete Jersey in black. Other colors are also available.You can get this amazing jerseys at Cyclish shop",
+  "slug": "chelsea-infinite-athlete-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/aa40b0ac21311ad118f7779dec15094c267da73448e215a3470197b11861e5fa",
+      "_id": {
+        "$oid": "663885aa7d923bc4227018f3"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663885aa7d923bc4227018f4"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663885aa7d923bc4227018f5"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 5,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d5"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-06T07:24:26.659Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa1c488e694de980055cc"
+  },
+  "name": "AC Milan X Kakashi Jersey",
+  "description": "In the Naruto Universe, today we present to you Kakashi Sensei who is featured on our AC Milan custom Jersey. All the customizations are done by Cyclish and you can make that purchase here",
+  "slug": "ac-milan-x-kakashi-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/d4adb885d9cd688925c50b88fc58aedf85a861f9c53f4fb9b2e736a0370bc413",
+      "_id": {
+        "$oid": "663aa1c488e694de980055cd"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa1c488e694de980055ce"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa1c488e694de980055cf"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T21:48:52.951Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa23288e694de980055d9"
+  },
+  "name": "AC Milan X Luffy",
+  "description": "Anime jerseys are the way to go. Do just buy that basic footbal jersey from your local store thinking you look cool. Cyclish bring you the best customizations to give you the best urban wear that you'll definitely look cool in",
+  "slug": "ac-milan-x-luffy",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/bbef3888aa14e1478c584b09dd526e57047bb0c05f3ca144d476a8d167f723d0",
+      "_id": {
+        "$oid": "663aa23288e694de980055da"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa23288e694de980055db"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa23288e694de980055dc"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T21:50:42.994Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa2a588e694de980055e6"
+  },
+  "name": "AC Milan Japanese Custom Jersey",
+  "description": "Honestly, we don't know what these Japanese characters stand for but all we know is that they look cool so we desided to add them to this AC Milan jersey so you could also look cool.",
+  "slug": "ac-milan-japanese-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/0652e045289e0ba6a6d6fa92ef78fcb1d8ab386c3a004183353c6fafee00cbcc",
+      "_id": {
+        "$oid": "663aa2a588e694de980055e7"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa2a588e694de980055e8"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa2a588e694de980055e9"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 4,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T21:52:37.914Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa2fd88e694de980055f3"
+  },
+  "name": "AC Milan Jersey",
+  "description": "This is just the basic AC Milan Jersey but not so basic because it was custom made by Cyclish that gives you the best custom made footbakk jerseys",
+  "slug": "ac-milan-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/152f4c48709c10cdb59f257cd85874497ef83e4b64975fe761a0876e317d7620",
+      "_id": {
+        "$oid": "663aa2fd88e694de980055f4"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa2fd88e694de980055f5"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa2fd88e694de980055f6"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T21:54:05.263Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa38488e694de98005600"
+  },
+  "name": "Bayern Munich Danger Jersey",
+  "description": "The name speaks for itself. Danger!! That's what Bayern Munich is. Buy this custom Bayern Munich Jersey from Cyclish",
+  "slug": "bayern-munich-danger-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/ec28fb43d8952bd339624c2974aef3ca3411aded50a3578399f96957bf22b3b5",
+      "_id": {
+        "$oid": "663aa38488e694de98005601"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa38488e694de98005602"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa38488e694de98005603"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d4"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T21:56:20.587Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda8"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa40588e694de9800560d"
+  },
+  "name": "Bayern Munich Freedom Jersey",
+  "description": "With the cool butterfly print on it, this Bayern Munich Custom Jersey oozes nothing but class and style. Cyclish is here to give you the best football jerseys customized to your liking that you can purchase in Nairobi Kenya",
+  "slug": "bayern-munich-freedom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/3a0101dbbe2c334a7cd7cbb4231a2a30ba87e1442c3ab42a9ede104d230ad975",
+      "_id": {
+        "$oid": "663aa40588e694de9800560e"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa40588e694de9800560f"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa40588e694de98005610"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d4"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T21:58:29.251Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda8"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa4ac88e694de9800561b"
+  },
+  "name": "Bayern Munich Streetwear Jersey",
+  "description": "Look at the awesome flowers and the fine prints on our Bayern Munich Custom Jersey. If you belong to the streets, pun intended, then this custom jersey is what you need in your collection. Buy custom football jerseys in Nairobi Kenya at Cyclish.",
+  "slug": "bayern-munich-streetwear-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/c02664c7d7cb90d0fbfe6e49ba69867eff6bededff07b07a312020437d718c90",
+      "_id": {
+        "$oid": "663aa4ac88e694de9800561c"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa4ac88e694de9800561d"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa4ac88e694de9800561e"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d4"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T22:01:16.227Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda8"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa5a488e694de9800562a"
+  },
+  "name": "Juventus Stay Jersey",
+  "description": "This is a very simple Custom Juventus Jersey that you can buy at Cyclish. The jersey has the Juventus logo on it and a custom made print that makes it unique and classy.",
+  "slug": "juventus-stay-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/173d7381442faa66ed19c6bf4462c2fb345d37e3e5a1025c03ea64a0a9a1abdf",
+      "_id": {
+        "$oid": "663aa5a488e694de9800562b"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa5a488e694de9800562c"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa5a488e694de9800562d"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d9"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T22:05:24.965Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa5e288e694de98005636"
+  },
+  "name": "Juventus Distorted Jersey",
+  "description": "This is a very simple Custom Juventus Jersey that you can buy at Cyclish. The jersey has the Juventus logo on it and a custom made print that makes it unique and classy.",
+  "slug": "juventus-distorted-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/2198196a24cad00e8fff24df299d517d73ee0cea8a0c35941b32e7120aba2e8a",
+      "_id": {
+        "$oid": "663aa5e288e694de98005637"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa5e288e694de98005638"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa5e288e694de98005639"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d9"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T22:06:26.015Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa61688e694de98005642"
+  },
+  "name": "Juventus Astronaunt Jersey",
+  "description": "This is a very simple Custom Juventus Jersey that you can buy at Cyclish. The jersey has the Juventus logo on it and a custom made print that makes it unique and classy.",
+  "slug": "juventus-astranaunt-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/13b0a409ab940fe3378d3bb2adf9ffedbddcceb7661c92a553b8c0fe2c090ab1",
+      "_id": {
+        "$oid": "663aa61688e694de98005643"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa61688e694de98005644"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa61688e694de98005645"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d9"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T22:07:18.404Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa68f88e694de9800564f"
+  },
+  "name": "PSG X The Punisher",
+  "description": "This is a very simple Custom PSG Jersey that you can buy at Cyclish. The jersey has the PSG logo on it and a custom made The Punisher print that makes it unique and classy.",
+  "slug": "psg-x-the-punisher",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/917f0cff70a1a8d4c7472574c4c1c3f439f5ca74dd86dff557035623152a9477",
+      "_id": {
+        "$oid": "663aa68f88e694de98005650"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa68f88e694de98005651"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa68f88e694de98005652"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T22:09:19.841Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804edaa"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa6c488e694de9800565b"
+  },
+  "name": "PSG X Itachi Uchiha Jersey",
+  "description": "This is a very simple Custom PSG Jersey that you can buy at Cyclish. The jersey has the PSG logo on it and a custom Itachi print that makes it unique and classy.",
+  "slug": "psg-x-itachi-uchiha-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/9684d10a0e7d7971bd8b101f7d3b77d0c34f2d8be556345d04da05ef4adaf077",
+      "_id": {
+        "$oid": "663aa6c488e694de9800565c"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa6c488e694de9800565d"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa6c488e694de9800565e"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T22:10:12.091Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804edaa"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa6dc88e694de98005669"
+  },
+  "name": "PSG X Itachi Uchiha Jersey",
+  "description": "This is a very simple Custom PSG Jersey that you can buy at Cyclish. The jersey has the PSG logo on it and a custom Itachi print that makes it unique and classy.",
+  "slug": "psg-x-itachi-uchiha-jersey-177237",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/ee0b8798f57d75b701ff764be18be811707080f8dbf8c3819cb758c0cf0615ab",
+      "_id": {
+        "$oid": "663aa6dc88e694de9800566a"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa6dc88e694de9800566b"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa6dc88e694de9800566c"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T22:10:36.080Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804edaa"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa75088e694de98005676"
+  },
+  "name": "Inter Milan Anime Jersey",
+  "description": "This is a very simple Custom Inter Milan Jersey that you can buy at Cyclish. The jersey has the Inter Milan logo on it and a custom anime print that makes it unique and classy.",
+  "slug": "inter-milan-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/fd4d04b2b70b7c653a18b45d7a684dbf69fc1f07d2783e7fb1117acc75ed5162",
+      "_id": {
+        "$oid": "663aa75088e694de98005677"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa75088e694de98005678"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa75088e694de98005679"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d8"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T22:12:32.382Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa78688e694de98005682"
+  },
+  "name": "Inter Milan Spiderman Jersey",
+  "description": "This is a very simple Custom Inter Milan Jersey that you can buy at Cyclish. The jersey has the Inter Milan logo on it and a custom spiderman print that makes it unique and classy.",
+  "slug": "inter-milan-spiderman-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/8e154425feb3b52359f63054ef67fd5acaae2f2e3c344e45faef74636dee80d2",
+      "_id": {
+        "$oid": "663aa78688e694de98005683"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa78688e694de98005684"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa78688e694de98005685"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 5,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d8"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T22:13:26.812Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "663aa7ac88e694de9800568e"
+  },
+  "name": "Inter Milan Distorted Jersey",
+  "description": "This is a very simple Custom Inter Milan Jersey that you can buy at Cyclish. The jersey has the Inter Milan logo on it and a custom print that makes it unique and classy.",
+  "slug": "inter-milan-distorted-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": "https://festinekt.s3.amazonaws.com/2c01c0b2fd17c7d8867fb126ff48ee0cbd5117fdb37336a6af693acbbe551c79",
+      "_id": {
+        "$oid": "663aa7ac88e694de9800568f"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "663aa7ac88e694de98005690"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "663aa7ac88e694de98005691"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d8"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-07T22:14:04.414Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "6652587c0a9c5121b1a19ca6"
+  },
+  "name": "Manchester United Anime Custom Jersey",
+  "description": "Showcase your passion for football and anime with the exclusive Manchester United Anime Custom Jersey by Cyclish, featuring Itachi Uchiha on the back. This unique jersey seamlessly blends the iconic red and black of Manchester United with a stunning anime design, making it a must-have for fans of both the club and Naruto.Crafted from premium, breathable fabric, our custom jersey ensures ultimate comfort and performance on and off the field. The front proudly displays the Manchester United crest, while the back features a high-quality print of Itachi Uchiha, bringing a touch of anime flair to your football gear. Perfect for matches, casual wear, or as a standout gift, this jersey highlights your diverse interests and impeccable style. Order your Manchester United Anime Custom Jersey from Cyclish today and wear your fandom with pride.",
+  "slug": "manchester-united-anime-custom-jersey",
+  "price": 2500,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/ce77cd8c7895f486d2550ccd264c6fc9c78eff11ad7f5e6fb747e289c0724d97",
+        "https://festinekt.s3.amazonaws.com/4d40fbcda870e5ca67ec459a77334dcb975ecec12f48faefe66cf4f8702ded16"
+      ],
+      "_id": {
+        "$oid": "6652587c0a9c5121b1a19ca7"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6652587c0a9c5121b1a19ca8"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6652587c0a9c5121b1a19ca9"
+      }
+    }
+  ],
+  "colors": [
+    "Black",
+    "White",
+    "Cream"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 4,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d0"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-25T21:30:36.247Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66525a4a0a9c5121b1a1a463"
+  },
+  "name": "Manchester United Joker Custom Jersey",
+  "description": "Unleash your inner rebel with the exclusive Manchester United Joker Custom Jersey by Cyclish. This striking jersey combines the legendary red and black of Manchester United with an edgy Joker design, making it perfect for fans who love to stand out. Crafted from premium, breathable fabric, this custom jersey offers unmatched comfort and performance. The front showcases the iconic Manchester United crest, while the back features a bold, high-quality print of the Joker, adding a unique twist to your football attire. Ideal for matches, casual wear, or as a unique gift, this jersey merges your passion for football and your love for the iconic villain. Order your Manchester United Joker Custom Jersey from Cyclish today and wear your style with confidence.",
+  "slug": "manchester-united-joker-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/a0d9bdabd9b97d20ca3c129c527d11b5100d518666b6ba0047e9dddd5b8d44e6"
+      ],
+      "_id": {
+        "$oid": "66525a4a0a9c5121b1a1a464"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66525a4a0a9c5121b1a1a465"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66525a4a0a9c5121b1a1a466"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 4,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d0"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-25T21:38:18.587Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66525b290a9c5121b1a1a472"
+  },
+  "name": "AC Milan Wolf Custom Jersey",
+  "description": "Show your fierce loyalty with the exclusive AC Milan Custom Jersey by Cyclish. This striking jersey blends the iconic black and red colors of AC Milan with an aggressive wolf design, making it a standout piece for dedicated fans. Crafted from premium, breathable fabric, this jersey offers exceptional comfort and performance, whether you're on the field or cheering from the stands. The front features the AC Milan crest and Puma logo, while the back showcases a bold, urban angel graphic, adding a unique streetwear twist to your football apparel. Perfect for matches, casual wear, or as a unique gift, this custom jersey highlights your passion for AC Milan and your distinct style. Order your AC Milan Custom Jersey from Cyclish today and wear your pride with confidence.",
+  "slug": "ac-milan-wolf-custom-jersey",
+  "price": 2500,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/be9bc29ea1117a5e3897801b50277118ece18672add7d07ee2d123597654e998",
+        "https://festinekt.s3.amazonaws.com/46b641cf88016d9b997e6f54f1254ef207b1a62baece8809fe94b0820f3b37a0"
+      ],
+      "_id": {
+        "$oid": "66525b290a9c5121b1a1a473"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66525b290a9c5121b1a1a474"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66525b290a9c5121b1a1a475"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 5,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-25T21:42:01.729Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda9"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66525ce60a9c5121b1a1a627"
+  },
+  "name": "Real Madrid Joker Custom Jersey",
+  "description": "Experience the fusion of two iconic worlds with the Real Madrid Joker Custom Jersey from Cyclish. Meticulously crafted to embody the essence of both Real Madrid's legacy of excellence and the enigmatic charm of the Joker, this jersey stands as a testament to the power of imagination and creativity. Made with premium materials, it promises unparalleled comfort and durability, ensuring you stay at the top of your game whether you're on the field or cheering from the sidelines.Make a bold statement and showcase your unique style with the Real Madrid Joker Custom Jersey. Perfect for die-hard fans looking to stand out from the crowd, this exclusive creation captures the essence of footballing prowess and pop culture allure. Elevate your fan experience and embrace the thrill of the game with this one-of-a-kind jersey.",
+  "slug": "real-madrid-joker-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/ecbd26235e7b92597ba55ed8aa5b5fe553bc5427bdf5813b70ab32a6b4b1571d"
+      ],
+      "_id": {
+        "$oid": "66525ce60a9c5121b1a1a628"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66525ce60a9c5121b1a1a629"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66525ce60a9c5121b1a1a62a"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d2"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-25T21:49:26.941Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": [
+    {
+      "$oid": "6637839066c84da7f9c9078c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "66525d8b0a9c5121b1a1a635"
+  },
+  "name": "Chelsea Nike Roar Custom Jersey",
+  "description": "Roar with pride in the Chelsea Lion Roar Custom Jersey, exclusively crafted by Cyclish. This emblematic design celebrates the rich history and indomitable spirit of Chelsea Football Club, encapsulating the ferocity and majesty of the lion's roar. Immerse yourself in the legacy of greatness while embodying the strength and determination that define Chelsea's storied journey. Indulge in unparalleled comfort and quality with this meticulously crafted jersey, designed for both performance and style. Whether you're on the pitch or in the stands, let the lion's roar resonate as a symbol of your unwavering support for Chelsea. Make a statement like never before and unleash your passion with the Chelsea Lion Roar Custom Jersey, a true testament to the heart and soul of the Blues. Order yours today and reignite the roar of victory.",
+  "slug": "chelsea-nike-roar-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/35932e958f80ff0842562be60f62795207294f9a70762a6439f442af1b1d0ff9"
+      ],
+      "_id": {
+        "$oid": "66525d8b0a9c5121b1a1a636"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66525d8b0a9c5121b1a1a637"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66525d8b0a9c5121b1a1a638"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d5"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-25T21:52:11.539Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "665387906146b4a78956938a"
+  },
+  "name": "Japan National Team Anime Custom Jersey",
+  "description": "Elevate your game with the exclusive Custom Japan Football Team Jersey by Cyclish. Designed to capture the essence of Japan's rich football heritage, this high-quality jersey is perfect for fans and players alike. Made from premium, breathable fabric, it ensures optimal performance and comfort. The traditional blue and white color scheme, complemented by subtle red accents, symbolizes the Japanese flag, while precision stitching and high-grade materials maintain vibrant colors and a sharp design. Cyclish offers personalized options to make your Japan football jersey truly unique. Add your name and favorite number with durable, fade-resistant printing. This versatile jersey is perfect for matches, casual outings, or as a gift for football lovers. Renowned for our commitment to quality and customer satisfaction, Cyclish guarantees excellence in every jersey. Order your custom-designed Japan football jersey today and show your support for Japan football in style.",
+  "slug": "japan-national-team-anime-custom-jersey",
+  "price": 2500,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/aa8a1fe718d7a81616c2eff3d772d1fd682430a4597700ae00a2fba3f57bf773",
+        "https://festinekt.s3.amazonaws.com/be1b00ebc28340e0d7db3f1c097ef385ff0175e15d54f2983600ab1506a67d7e"
+      ],
+      "_id": {
+        "$oid": "665387906146b4a78956938b"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "665387906146b4a78956938c"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "665387906146b4a78956938d"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "international",
+  "team": {
+    "$oid": "66538f67836b3e4d4f81fa00"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-05-26T19:03:44.616Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "6660c10e4cacda0f7bafc8ca"
+  },
+  "name": "Brazil X Itachi Uchiha Custom Anime Jersey",
+  "description": "This custom jersey blends Brazilian football and anime culture, featuring the character Kakashi Hatake from 'Naruto' The black jersey displays the Brazil Football Federation logo on the upper left chest and a Nike logo on the upper right. A colorful illustration of Kakashi in his green vest and mask adorns the lower right side, accompanied by Japanese characters (代理) meaning ' and the name 'Kakashi' in English. Manufactured by Shein, this unique piece is ideal for fans of both Brazilian football and 'Naruto,' and is sold by Cyclish, known for personalized and themed sportswear.",
+  "slug": "brazil-x-itachi-uchiha-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/e546be3445c14adb7a44ab964971a1a6d7ebc3561f7bad5996772d5430a50ca6"
+      ],
+      "_id": {
+        "$oid": "6660c10e4cacda0f7bafc8cb"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6660c10e4cacda0f7bafc8cc"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6660c10e4cacda0f7bafc8cd"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "international",
+  "team": {
+    "$oid": "6660bef55abd1a9ae08f34f0"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-05T19:48:30.463Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "6660c409be5d9a8a57cca0e5"
+  },
+  "name": "Red Bull Racing 2021 Max Verstappen World Champion T-Shirt",
+  "description": "This t-shirt celebrates Max Verstappen's 2021 World Championship with the Red Bull Racing team. It features a striking design, prominently displaying the Red Bull Racing logo and a bold graphic commemorating Verstappen's achievement. The shirt is likely made from high-quality materials to ensure comfort and durability, making it a perfect keepsake for fans of Formula 1 and Red Bull Racing. This commemorative t-shirt serves as a stylish tribute to Verstappen's remarkable season and championship victory.",
+  "slug": "red-bull-racing-2021-max-verstappen-world-champion-t-shirt",
+  "price": 3500,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/58a5fd32e91a908f1c8a18e397a307e7628c25baf3e354571788ecdc699acab6"
+      ],
+      "_id": {
+        "$oid": "6660c409be5d9a8a57cca0e6"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6660c409be5d9a8a57cca0e7"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6660c409be5d9a8a57cca0e8"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 5,
+  "type": "international",
+  "team": {
+    "$oid": "6660c2c33a500cf08431c4a6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-05T20:01:13.137Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "666b4975f2223a7e2e7905dd"
+  },
+  "name": "Manchester City x Joker Custom Puma Jersey",
+  "description": "Unleash your inner villain and rep the Citizens in style! Cyclish brings you the ultimate Manchester City x Joker mashup jersey. This exclusive design blends the iconic City light blue with the Joker's infamous grin, making a statement that's both bold and playfully villainous. Crafted from high-quality, breathable fabric, this jersey keeps you cool and comfortable on the pitch or cheering from the stands. Don't just support the Citizens, embrace the chaos! Personalize your jersey with your own name and number for a truly unique look that'll leave your opponents speechless. Show your love for Manchester City and your dark side – all in one unforgettable jersey, only available at Cyclish. Represent your team and unleash your inner mischief-maker with this must-have mashup! #ManCity #Joker #CustomJerseyKE",
+  "slug": "manchester-city-x-joker-custom-puma-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/930c5323b561c516147bac9f3178af86cd59d36c5dcb87959b0f825cf177d01a"
+      ],
+      "_id": {
+        "$oid": "666b4975f2223a7e2e7905de"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "666b4975f2223a7e2e7905df"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "666b4975f2223a7e2e7905e0"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "international",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3ce"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-13T19:33:09.662Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "666ca69ef2223a7e2e796958"
+  },
+  "name": "Arsenal x Goku, Dragon Ball, Custom Jersey",
+  "description": "Unleash your inner Super Saiyan with the exclusive Arsenal x Goku Dragon Ball custom jersey from Cyclish. This unique jersey features a striking black base with a white silhouette of Goku in his Super Saiyan form, perfectly blending the legendary anime with Arsenal's rich football heritage. Made with high-quality, breathable fabric, it offers maximum comfort and durability, making it ideal for both match days and casual wear. The jersey proudly displays the Arsenal crest and Adidas logo, ensuring authenticity and a touch of class. Stand out with this one-of-a-kind jersey that merges two iconic worlds – football and anime. Perfect for Arsenal fans and Dragon Ball enthusiasts alike, this versatile jersey is a must-have for showcasing your fandom. Crafted with precision by Cyclish, each piece guarantees a unique and personalized experience. Order your Arsenal x Goku Dragon Ball custom jersey today and elevate your game and style!",
+  "slug": "arsenal-x-goku-dragon-ball-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/f8a0eea9f77bf05278bac6286dd95291e19f0533ef8f86896d99ee65141afcf8"
+      ],
+      "_id": {
+        "$oid": "666ca69ef2223a7e2e796959"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "666ca69ef2223a7e2e79695a"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "666ca69ef2223a7e2e79695b"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d1"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-14T20:22:54.520Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "666fd9ee1279c9709c40064f"
+  },
+  "name": "Argentina x Jinwoo Custom Anime Jersey",
+  "description": "Elevate your style with the exclusive Anime Fusion Football Tee from Cyclish. This unique black t-shirt seamlessly blends sports and anime culture, featuring high-quality prints from Adidas and the Argentina Football Association (AFA) emblem. Stand out with the striking character design of Jinwoo from the popular manhwa, Solo Leveling, adding a bold touch of individuality. Crafted for comfort and durability, this tee is perfect for both football enthusiasts and anime fans alike. Embrace the fusion of passion and style with this one-of-a-kind piece. Available now at Cyclish.",
+  "slug": "argentina-x-jinwoo-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/a0f83a2eaa7a1038310573fab1a1b1b891e5a19c666e93a5c8a653c76ffa8fbd"
+      ],
+      "_id": {
+        "$oid": "666fd9ee1279c9709c400650"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "666fd9ee1279c9709c400651"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "666fd9ee1279c9709c400652"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "666fd891fa7a0f57f87423e5"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T06:38:38.350Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "666fda6c1279c9709c40065c"
+  },
+  "name": "Argentina x Sasuke Custom Anime Jersey",
+  "description": "Step up your fashion game with the Sasuke Fusion Football Tee from Cyclish. This sleek black t-shirt effortlessly merges sports and anime fandom, showcasing premium prints from Adidas and the Argentina Football Association (AFA) logo. Featuring the iconic character Sasuke Uchiha from the beloved anime, Naruto, this tee brings a powerful and edgy vibe to your wardrobe. Designed for comfort and longevity, it is a must-have for football fans and anime enthusiasts alike. Embrace the perfect blend of passion and style with this exclusive piece, now available at Cyclish.",
+  "slug": "argentina-x-sasuke-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/dbba15cb0094cdd9447d8dbd8a12acf84f15501b5098fa6e2b6ba332949e7288"
+      ],
+      "_id": {
+        "$oid": "666fda6c1279c9709c40065d"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "666fda6c1279c9709c40065e"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "666fda6c1279c9709c40065f"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "666fd891fa7a0f57f87423e5"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T06:40:44.034Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "666fdacf1279c9709c400669"
+  },
+  "name": "Argentina x Kakashi Custom Anime Jersey",
+  "description": "Unleash your inner ninja with the Kakashi Fusion Football Tee from Cyclish. This stylish black t-shirt perfectly combines the worlds of football and anime, featuring top-tier prints from Adidas and the Argentina Football Association (AFA) logo. Highlighted with the striking silhouette of Kakashi Hatake from, Naruto, this tee adds a sleek and mysterious edge to your look. Designed for ultimate comfort and durability, it's ideal for both avid football fans and anime lovers. Capture the essence of both passions with this exclusive piece, available now at Cyclish.",
+  "slug": "argentina-x-kakashi-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/e3c035e42d6c34ac500b7ff5cda355a1f68ce2f8f1123b9b4430a69e0cb4e5ca"
+      ],
+      "_id": {
+        "$oid": "666fdacf1279c9709c40066a"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "666fdacf1279c9709c40066b"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "666fdacf1279c9709c40066c"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "666fd891fa7a0f57f87423e5"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T06:42:23.539Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "666fddcf1279c9709c400cfc"
+  },
+  "name": "Liverpool Custom Anime Jersey",
+  "description": "This unique jersey seamlessly merges the world of anime with the passion for football, creating a standout piece that is perfect for any enthusiast. High-Quality Fabric: Made from premium, breathable materials that ensure maximum comfort whether you're on the pitch or in the stands.Bold Design: Featuring an iconic character from a popular anime series, the vivid print is designed to last, resisting fading and peeling",
+  "slug": "liverpool-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/027f514d55e250a47398c39b35c0e2ef2834ffaa25ecc70084a418e0607286cb"
+      ],
+      "_id": {
+        "$oid": "666fddcf1279c9709c400cfd"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "666fddcf1279c9709c400cfe"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "666fddcf1279c9709c400cff"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T06:55:11.838Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "666fde8e1279c9709c400ed8"
+  },
+  "name": "Liverpool Custom Art Jersey",
+  "description": "A blend of high-fashion art with the spirit of football, making it a perfect piece for those who want to stand out and make a statement. Elevate your style with our striking Custom Art x Football Jersey, exclusively designed by Cyclish. Crafted from top-grade, breathable materials to ensure all-day comfort and durability, whether you're cheering in the stands or hitting the streets. Featuring an avant-garde portrait of a woman in monochrome, this design is a bold expression of art that’s sure to turn heads.",
+  "slug": "liverpool-custom-art-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/e83f3a1392b1dd4085b58c5fa040fb1ef4afc739eb4a04533c2292ef30128ee6"
+      ],
+      "_id": {
+        "$oid": "666fde8e1279c9709c400ed9"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "666fde8e1279c9709c400eda"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "666fde8e1279c9709c400edb"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T06:58:22.919Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "666fdf351279c9709c401152"
+  },
+  "name": "Liverpool x Biggie Custom Jersey",
+  "description": "This one-of-a-kind jersey fuses the spirit of hip-hop with the fervor of football, creating an iconic piece perfect for fans of both world. Celebrate the legacy of a music icon while showing off your football allegiance with our exclusive Custom Biggie x Liverpool FC Jersey, crafted by Cyclish. Featuring a bold, monochrome portrait of The Notorious B.I.G., this design pays homage to one of the greatest rappers of all time. This jersey is designed for a comfortable fit for all genders, available in a variety of sizes to suit every fan.",
+  "slug": "liverpool-x-biggie-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/56b15a8e9a1f36bc7b6f2b96b7007cb2779b174ddadcf0d748e109d411824218"
+      ],
+      "_id": {
+        "$oid": "666fdf351279c9709c401153"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "666fdf351279c9709c401154"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "666fdf351279c9709c401155"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T07:01:09.592Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "666fdfab1279c9709c40115f"
+  },
+  "name": "Liverpool x Gintoki Custom Anime Jersey",
+  "description": "Dive into a unique blend of anime culture and football passion with our exclusive Custom Gintoki x Liverpool FC Jersey, expertly designed by Cyclish. This exceptional jersey merges the adventurous spirit of Gintoki Sakata from 'Gintama' with the enthusiasm for Liverpool FC, creating a standout piece for fans of both anime and football.",
+  "slug": "liverpool-x-gintoki-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/2ec17621963d2214a0013bfc4222368d9679301842d38a4887b0388789da405e"
+      ],
+      "_id": {
+        "$oid": "666fdfab1279c9709c401160"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "666fdfab1279c9709c401161"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "666fdfab1279c9709c401162"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T07:03:07.675Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "667049401a366764e9bf5cc0"
+  },
+  "name": "Manchester United x Naruto Custom Anime Jersey",
+  "description": "This is a fully customized Naruto x Manchester United Custom Jersey brought to you by Cyclish. The t-shirt is made of cotton, black in color and features some cool graphics designed by Cyclish.",
+  "slug": "manchester-united-x-naruto-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/d9f395bc5526856b20ebc5d5439cc778b1edda2f09b06007986701c4e98d0a18"
+      ],
+      "_id": {
+        "$oid": "667049401a366764e9bf5cc1"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "667049401a366764e9bf5cc2"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "667049401a366764e9bf5cc3"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d0"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T14:33:36.415Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "667049a51a366764e9bf5ccd"
+  },
+  "name": "Manchester United Naruto Fusion Custom Anime Jersey",
+  "description": "Showcase your dual fandom with the Naruto Manchester United Fusion Tee from Cyclish. This bold black t-shirt merges the legendary world of Naruto with the iconic Manchester United branding. Featuring the renowned Manchester United crest alongside an impressive depiction of Naruto Uzumaki, this tee embodies the spirit of determination and excellence. Crafted for comfort and durability, it's perfect for football enthusiasts and anime aficionados alike. Stand out and celebrate your passions with this unique piece, now available at Cyclish.",
+  "slug": "manchester-united-naruto-fusion-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/e036a7bde9815519f415da8d36e73f2e0239d930d76ec80f1af00b7a42a2f906"
+      ],
+      "_id": {
+        "$oid": "667049a51a366764e9bf5cce"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "667049a51a366764e9bf5ccf"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "667049a51a366764e9bf5cd0"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d0"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T14:35:17.266Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66704a131a366764e9bf5cda"
+  },
+  "name": "Manchester United Batman Custom Jersey",
+  "description": "Embrace the power of the Dark Knight with the Batman Manchester United Fusion Tee from Cyclish. This striking black t-shirt seamlessly blends the iconic Manchester United crest with the legendary Batman logo. Featuring a bold graphic of Batman, this tee symbolizes strength, resilience, and unwavering support for your favorite football team. Made with premium materials for comfort and durability, it's an ideal choice for both dedicated Manchester United fans and Batman enthusiasts. Elevate your style and showcase your fandom with this exclusive piece, available now at Cyclish.",
+  "slug": "manchester-united-batman-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/46089803d62818b596a09c44b1dad8e6061920506314d2e570c1c00df6218a59"
+      ],
+      "_id": {
+        "$oid": "66704a131a366764e9bf5cdb"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66704a131a366764e9bf5cdc"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66704a131a366764e9bf5cdd"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 4,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d0"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T14:37:07.051Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66704af51a366764e9bf5db7"
+  },
+  "name": "Manchester City Custom Art Jersey",
+  "description": "A combination of artististry and class. We presdent to you the Manchester City Artistic Custom Jersey created by Cyclish. The t-shirt featured a cool design that would fit any look",
+  "slug": "manchester-city-custom-art-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/49aee58cbd57fd54fb13d9bcb925c3b985b96f8d78903ae91f1b479224b1ab7a"
+      ],
+      "_id": {
+        "$oid": "66704af51a366764e9bf5db8"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66704af51a366764e9bf5db9"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66704af51a366764e9bf5dba"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3ce"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T14:40:53.336Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66704b3c1a366764e9bf5dc7"
+  },
+  "name": "Manchester City Cute Cat Custom Jersey",
+  "description": "Step up your style game with the Cool Cat Manchester City Fusion Tee from Cyclish. This trendy black t-shirt perfectly combines the sleek Manchester City crest with a unique and eye-catching cool cat print. Designed to capture attention, this tee is crafted from high-quality materials, ensuring both comfort and durability. Ideal for passionate Manchester City fans who want to add a playful twist to their wardrobe, this exclusive piece is now available at Cyclish. Celebrate your love for football with a touch of feline flair.",
+  "slug": "manchester-city-cute-cat-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/28b34786f4493f88f5580c0b2ed187188204f9718a43e9c43debceee54ffdbe2"
+      ],
+      "_id": {
+        "$oid": "66704b3c1a366764e9bf5dc8"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66704b3c1a366764e9bf5dc9"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66704b3c1a366764e9bf5dca"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3ce"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T14:42:04.424Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66704cb81a366764e9bf5fa7"
+  },
+  "name": "Manchester City Custom Feminine Jersey",
+  "description": "Elevate your wardrobe with the Artistic Female Manchester City Fusion Tee from Cyclish. This sophisticated black t-shirt features the esteemed Manchester City crest alongside a stunning piece of female art. The unique design seamlessly blends elegance with team pride, making it a standout piece for any occasion. Crafted with premium materials for comfort and durability, this tee is perfect for dedicated Manchester City fans who appreciate art and style. Show off your team spirit with a touch of artistry, available exclusively at Cyclish.",
+  "slug": "manchester-city-custom-feminine-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/2ce3c8ddadc5e8549cb6f813a2db4d0ca2c05a82533b15251300dcb06cb15947"
+      ],
+      "_id": {
+        "$oid": "66704cb81a366764e9bf5fa8"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66704cb81a366764e9bf5fa9"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66704cb81a366764e9bf5faa"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3ce"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T14:48:24.797Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66704d5a1a366764e9bf5fb5"
+  },
+  "name": "Barcelona Kakashi Custom Nike Jersey",
+  "description": "Unite the thrill of anime with the passion of football with the Kakashi Barcelona Fusion Tee from Cyclish. This striking black t-shirt features the iconic FC Barcelona crest alongside a dynamic depiction of Kakashi Hatake from 'Naruto.' Perfectly blending sports and anime culture, this tee is designed for comfort and durability, making it an ideal choice for both Barça fans and Naruto enthusiasts. Stand out and showcase your unique fandom with this exclusive piece, now available at Cyclish. Embrace the fusion of excellence and style.",
+  "slug": "barcelona-kakashi-custom-nike-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/bfbddc4f45c537ebc79163bd33944e2c73f5646be204a9f1fc8610181b070699"
+      ],
+      "_id": {
+        "$oid": "66704d5a1a366764e9bf5fb6"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66704d5a1a366764e9bf5fb7"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66704d5a1a366764e9bf5fb8"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 4,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3cf"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T14:51:06.234Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66704e031a366764e9bf612d"
+  },
+  "name": "Barcelona Femme Fatale Custom Adidas Jersey",
+  "description": "This chic black t-shirt seamlessly combines the prestigious FC Barcelona crest with a captivating image of a woman adorned with striking red lipstick and red painted nails. Exuding elegance and passion, this tee is crafted for comfort and durability, making it perfect for die-hard Barça fans who appreciate a touch of glamour. Stand out and celebrate your love for football with this sophisticated piece, now available at Cyclish. Embrace the allure of sport and style",
+  "slug": "barcelona-femme-fatale-custom-adidas-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/f168f1aca76232fb6916a9d23fb199879508c6c461e0b68639bbb455afd2b58f"
+      ],
+      "_id": {
+        "$oid": "66704e031a366764e9bf612e"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66704e031a366764e9bf612f"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66704e031a366764e9bf6130"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3cf"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T14:53:55.365Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66704ebe1a366764e9bf617d"
+  },
+  "name": "Barcelona Cool Chick Custom Jersey",
+  "description": "Showcase your unique flair with the Cool Chick Barcelona Fusion Tee from Cyclish. This fashionable black t-shirt features the iconic FC Barcelona crest alongside a stylish illustration of a cool chick wearing a cap, earrings, painted nails, and a cape. Combining bold fashion elements with your favorite football team, this tee is designed for comfort and durability, perfect for trendsetters and Barça fans alike. Make a statement and express your individuality with this exclusive piece, now available at Cyclish. Celebrate the fusion of style and sport in one chic package.",
+  "slug": "barcelona-cool-chick-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/c62f1b198d5f0932bbd79693426dfd05fd018eaf10a729bf30b57daa47c88310"
+      ],
+      "_id": {
+        "$oid": "66704ebf1a366764e9bf617e"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66704ebf1a366764e9bf617f"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66704ebf1a366764e9bf6180"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3cf"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T14:57:03.002Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66704f561a366764e9bf618a"
+  },
+  "name": "Chelsea Lone Wolf Custom Jersey",
+  "description": "Express a deeper side of fandom with the Lone Wolf Chelsea Fusion Tee from Cyclish. This impactful black t-shirt features the iconic Chelsea FC crest alongside a striking illustration of a solitary figure in a hoodie, capturing a sense of introspection and resilience. Designed with high-quality materials for ultimate comfort and durability, this tee is perfect for Chelsea supporters who appreciate a blend of emotion and style. Stand out and tell your story with this exclusive piece, now available at Cyclish. Celebrate your love for football with a touch of individuality.",
+  "slug": "chelsea-lone-wolf-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/cda39aab0470d41325525eed5ae5662c33c1c701ee2e19d5d53ab4d6216e3c51"
+      ],
+      "_id": {
+        "$oid": "66704f561a366764e9bf618b"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66704f561a366764e9bf618c"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66704f561a366764e9bf618d"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 5,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d5"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T14:59:34.539Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66704fc51a366764e9bf6197"
+  },
+  "name": "Chelsea x Luffy Custom Jersey",
+  "description": "This dynamic black t-shirt showcases the iconic Chelsea FC crest alongside a bold depiction of Monkey D. Luffy from 'One Piece.' Merging the thrill of football with the excitement of anime, this tee is crafted from premium materials to ensure comfort and durability. Perfect for Chelsea fans and anime enthusiasts alike, this exclusive piece is now available at Cyclish. Embark on a journey of passion and style, celebrating your dual fandom with pride.",
+  "slug": "chelsea-x-luffy-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/83a222e31c6a5241d7032bec74f470e77f8d5e4645da0a0fa80db748fbd090fd"
+      ],
+      "_id": {
+        "$oid": "66704fc51a366764e9bf6198"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66704fc51a366764e9bf6199"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66704fc51a366764e9bf619a"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 5,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d5"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T15:01:25.039Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": [
+    {
+      "$oid": "6637839066c84da7f9c9078c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6670503a1a366764e9bf61a4"
+  },
+  "name": "Chelsea x Itachi Uchiha Custom Anime Jersey",
+  "description": "Perfectly blending the world of football with the mystique of anime, this tee is crafted for both comfort and durability. Ideal for dedicated Chelsea fans and Naruto enthusiasts, this exclusive piece is now available at Cyclish. Showcase your unique fandom and stand out with this fusion of excellence and intrigue. This striking black t-shirt features the iconic Chelsea FC crest alongside a compelling image of Itachi Uchiha from 'Naruto'. Embrace the power of stealth and strategy with the Itachi Uchiha Chelsea Fusion Tee from Cyclish.",
+  "slug": "chelsea-x-itachi-uchiha-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/5a3101421cc893d90adb30bf7ede1c0a1521f8d08a90ead79a9500d431f8ff85"
+      ],
+      "_id": {
+        "$oid": "6670503a1a366764e9bf61a5"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6670503a1a366764e9bf61a6"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6670503a1a366764e9bf61a7"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d5"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T15:03:22.333Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "6670513f1a366764e9bf634c"
+  },
+  "name": "Arsenal x Godfather Custom Jersey",
+  "description": "Step into the world of classic cinema and football with the Arsenal x Godfather Collaboration Tee from Cyclish. This sophisticated navy blue t-shirt seamlessly merges the iconic Arsenal cannon with a stylized Godfather motif, paying homage to both the legendary football club and the timeless allure of the mafia epic. Crafted for supreme comfort and lasting quality, this tee is a must-have for Arsenal aficionados and cinema enthusiasts alike. Available exclusively at Cyclish, elevate your wardrobe with this unique blend of sporting heritage and cinematic grandeur.",
+  "slug": "arsenal-x-godfather-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/85e79ec8a3cb1a74cc8f6370a0c2e67cbe43eca8069d5420d7d20d6679b09a04"
+      ],
+      "_id": {
+        "$oid": "6670513f1a366764e9bf634d"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6670513f1a366764e9bf634e"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6670513f1a366764e9bf634f"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d1"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T15:07:43.506Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "6670517a1a366764e9bf6358"
+  },
+  "name": "Arsenal Kratos Custom Jersey",
+  "description": "Unleash the warrior spirit with the Arsenal x Kratos Legendary Warrior Tee from Cyclish. This bold red t-shirt merges the fierce Arsenal cannon with the iconic visage of Kratos from the God of War series, blending the passion of football with the intensity of gaming. Designed for ultimate comfort and durability, this tee is a must-have for Arsenal fans and gaming enthusiasts alike. Exclusively available at Cyclish, showcase your dual fandom and stand out with this powerful fusion of sporting prowess and mythical strength.",
+  "slug": "arsenal-kratos-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/afeb4e1ad6e37f22f85f841134d76087e0c0ff4f1a567791c9378313a61c5a47"
+      ],
+      "_id": {
+        "$oid": "6670517a1a366764e9bf6359"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6670517a1a366764e9bf635a"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6670517a1a366764e9bf635b"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d1"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T15:08:42.760Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "667051ba1a366764e9bf6364"
+  },
+  "name": "Arsenal x Joker Custom Jersey",
+  "description": "Embrace the unpredictability with the Arsenal x Joker Chaos Crest Tee from Cyclish. This striking purple t-shirt intertwines the iconic Arsenal cannon with an enigmatic Joker silhouette, embodying the essence of both football passion and chaotic charisma. Crafted for superior comfort and lasting style, this tee is a must-have for Arsenal devotees and fans of the Joker's mystique. Available exclusively at Cyclish, redefine your wardrobe with this unique blend of sporting heritage and villainous allure.",
+  "slug": "arsenal-x-joker-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/f57bc848666e0fd5fdc8cb9f4a4fbd724f74851bc7143963e8de5eb469c9ae62"
+      ],
+      "_id": {
+        "$oid": "667051ba1a366764e9bf6365"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "667051ba1a366764e9bf6366"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "667051ba1a366764e9bf6367"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d1"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T15:09:46.086Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "667052341a366764e9bf6371"
+  },
+  "name": "Real Madrid x Tupac Custom Jersey",
+  "description": "Celebrate the legends with the Real Madrid x Tupac Legends Collide Tee from Cyclish. This bold white t-shirt combines the iconic Real Madrid crest with a powerful Tupac Shakur motif, merging the passion of football with the spirit of hip-hop. Designed for comfort and style, this tee is a must-have for Real Madrid fans and Tupac enthusiasts alike. Available exclusively at Cyclish, showcase your dual fandom and honor the timeless legacies of both football and music with this unique fusion.",
+  "slug": "real-madrid-x-tupac-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/205ff785112a145398a6b754e18144cecc493bccc5ad529a8c9a60822981e2c0"
+      ],
+      "_id": {
+        "$oid": "667052341a366764e9bf6372"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "667052341a366764e9bf6373"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "667052341a366764e9bf6374"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d2"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T15:11:48.828Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": [
+    {
+      "$oid": "6637839066c84da7f9c9078c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6670528b1a366764e9bf637e"
+  },
+  "name": "Real Madrid x Biggie Custom Jersey",
+  "description": "Pay homage to legends with the Real Madrid x Biggie Legendary Crown Tee from Cyclish. This stylish black t-shirt combines the iconic Real Madrid crest with a distinctive Biggie Smalls crown motif, blending the passion of football with the legacy of hip-hop. Crafted for comfort and durability, this tee is a must-have for Real Madrid fans and admirers of Biggie's lyrical prowess. Available exclusively at Cyclish, elevate your wardrobe with this unique fusion of sporting heritage and musical greatness.",
+  "slug": "real-madrid-x-biggie-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/d65cae42e925b6d9cc61c4e12e49530929518608fda67c1c48aca460024866ce"
+      ],
+      "_id": {
+        "$oid": "6670528b1a366764e9bf637f"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6670528b1a366764e9bf6380"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6670528b1a366764e9bf6381"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 4,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d2"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T15:13:15.139Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "667052cd1a366764e9bf63cb"
+  },
+  "name": "Real Madrid Tupac Passion Custom Jersey",
+  "description": "Experience the passion with the Real Madrid x Tupac Thug Passion Tee from Cyclish. This striking navy blue t-shirt combines the iconic Real Madrid crest with a bold Tupac Shakur graphic, celebrating the intersection of football greatness and hip-hop legacy. Designed for comfort and style, this tee is a must-have for Real Madrid fans and Tupac enthusiasts alike. Exclusively available at Cyclish, show your dual devotion and embrace the spirit of thug passion with this unique fusion.",
+  "slug": "real-madrid-tupac-passion-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/aa2e385acf7ba44cad3f200735e101a5d364552d6db53ac6ae16a35b9e2dac32"
+      ],
+      "_id": {
+        "$oid": "667052cd1a366764e9bf63cc"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "667052cd1a366764e9bf63cd"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "667052cd1a366764e9bf63ce"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d2"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda7"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-17T15:14:21.638Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "6671d6d3829ab09e453739b2"
+  },
+  "name": "Manchester City Tanjiro, Demon Slayer Custom Jersey",
+  "description": "Dive into the world of anime and football with the Tanjiro Manchester City Fusion Tee from Cyclish. This stylish black t-shirt features the distinguished Manchester City crest alongside a vivid depiction of Tanjiro Kamado from Demon Slayer. Blending the dynamic energy of football with the courageous spirit of Tanjiro, this tee is crafted for comfort and durability. Perfect for Manchester City supporters and anime fans alike, this unique piece is now available at Cyclish. Celebrate your love for both worlds with this exclusive fusion of passion and style.",
+  "slug": "manchester-city-tanjiro-demon-slayer-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/fda629b22f4079849479eee5fcf73cd29f32be3061755f51feab6a8ec672ddf5"
+      ],
+      "_id": {
+        "$oid": "6671d6d3829ab09e453739b3"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "6671d6d3829ab09e453739b4"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "6671d6d3829ab09e453739b5"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3ce"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-06-18T18:49:55.491Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": [
+    {
+      "$oid": "6637839066c84da7f9c9078c"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "66b4955ae829d6d51a87b12e"
+  },
+  "name": "Japan x Naruto Adidas Custom Anime Jersey",
+  "description": "Unite your love for anime and sports with the exclusive Japan x Naruto custom jersey by Cyclish. This black jersey features a dynamic graphic of Kakashi Hatake, the iconic shinobi, poised with his sword, capturing the essence of Naruto's enduring spirit. The Japan Football Association crest is proudly displayed on the front, symbolizing the fusion of national pride and anime culture. Complemented by the Y-3 branding and Adidas logo on the sleeve, this jersey delivers a stylish yet sporty look. Crafted from premium materials, this jersey offers both comfort and durability, making it perfect for both on-field action and casual wear. Whether you're a football fan, an anime enthusiast, or both, this unique piece is designed to stand out. Elevate your wardrobe with a jersey that celebrates two beloved worlds in one bold design.",
+  "slug": "japan-x-naruto-adidas-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/5185d73a856645a91ae68042b3eb4120b24838838cbdbdfec7a1f5a0b337a8d8"
+      ],
+      "_id": {
+        "$oid": "66b4955ae829d6d51a87b12f"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66b4955ae829d6d51a87b130"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66b4955ae829d6d51a87b131"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "countInStock": 2,
+  "type": "international",
+  "team": {
+    "$oid": "66538f67836b3e4d4f81fa00"
+  },
+  "league": {
+    "$oid": "665389a08ee1b364b8538d1f"
+  },
+  "featured": null,
+  "status": 1,
+  "createdAt": {
+    "$date": "2024-08-08T09:52:26.122Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0,
+  "salePercentage": 30,
+  "saveBy": null,
+  "savedBy": []
+},
+{
+  "_id": {
+    "$oid": "66bd1f80007a8b32eb8a5c43"
+  },
+  "name": "Liverpool Ichigo Hollowfication Custom Anime Jersey",
+  "description": "Show off your love for Liverpool FC and anime with this custom jersey, inspired by Bleach. Featuring Ichigo's Hollow mask in a striking red and white design, this black jersey is a must-have for fans. With official Liverpool FC branding and a comfortable fit, it's perfect for both match day and casual wear. Designed by Cyclish.",
+  "slug": "liverpool-ichigo-hollowfication-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/7ff1e95f744c1aa81c319ab2f4ce7c71411731353d1b6a633a9d4db7c1191ba2"
+      ],
+      "_id": {
+        "$oid": "66bd1f80007a8b32eb8a5c44"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66bd1f80007a8b32eb8a5c45"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66bd1f80007a8b32eb8a5c46"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "salePercentage": 30,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "savedBy": [],
+  "createdAt": {
+    "$date": "2024-08-14T21:20:00.287Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66bd202c007a8b32eb8a5c7a"
+  },
+  "name": "Liverpool FC x Bleach Custom Anime Jersey",
+  "description": "Elevate your fan gear with this unique Liverpool FC jersey featuring Ichigo’s Hollow mask in a bold white design. Perfectly blending anime flair with football pride, this black jersey is designed by Cyclish and includes official Liverpool branding. Ideal for both matches and casual wear.",
+  "slug": "liverpool-fc-x-bleach-custom-anime-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/a1d412727f9073c3a594b9f7107f8147f45dbc8d628a3c0a83126aafea088eae"
+      ],
+      "_id": {
+        "$oid": "66bd202c007a8b32eb8a5c7b"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66bd202c007a8b32eb8a5c7c"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66bd202c007a8b32eb8a5c7d"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "salePercentage": 30,
+  "countInStock": 3,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "savedBy": [],
+  "createdAt": {
+    "$date": "2024-08-14T21:22:52.414Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66bd2090007a8b32eb8a5c87"
+  },
+  "name": "Liverpool FC x Money Heist Custom Jersey",
+  "description": "Make a bold statement with this Liverpool FC jersey featuring the iconic Dali mask from Money Heist. Designed by Cyclish, this black jersey blends the thrill of the hit series with football passion. Complete with official Liverpool FC and sponsor branding, it's perfect for any fan looking to stand out on match day or in casual wear.",
+  "slug": "liverpool-fc-x-money-heist-custom-jersey",
+  "price": 1850,
+  "images": [
+    {
+      "color": "Black",
+      "url": [
+        "https://festinekt.s3.amazonaws.com/4e31765babf75116b25eccaa91450b2a70ec1dd1281c335be376f948ddcf75b2"
+      ],
+      "_id": {
+        "$oid": "66bd2090007a8b32eb8a5c88"
+      }
+    },
+    {
+      "color": "White",
+      "url": null,
+      "_id": {
+        "$oid": "66bd2090007a8b32eb8a5c89"
+      }
+    },
+    {
+      "color": "Cream",
+      "url": null,
+      "_id": {
+        "$oid": "66bd2090007a8b32eb8a5c8a"
+      }
+    }
+  ],
+  "colors": [
+    "Black"
+  ],
+  "sizes": [
+    "2XL",
+    "XL",
+    "L",
+    "M",
+    "S",
+    "XS"
+  ],
+  "sale": false,
+  "salePrice": 1295,
+  "salePercentage": 30,
+  "countInStock": 1,
+  "type": "club",
+  "team": {
+    "$oid": "663697e77bcabc2d4900b3d3"
+  },
+  "league": {
+    "$oid": "663692a0d1b8cea14804eda6"
+  },
+  "featured": null,
+  "status": 1,
+  "savedBy": [],
+  "createdAt": {
+    "$date": "2024-08-14T21:24:32.493Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:33:00.361Z"
+  },
+  "__v": 0
+}]

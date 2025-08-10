@@ -1,0 +1,1545 @@
+[{
+  "_id": {
+    "$oid": "666ea1961a65108509d5bcef"
+  },
+  "user": {
+    "$oid": "6637839066c84da7f9c9078c"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJK-0ae05e9a-edef-49fa-b0de-9d8bdee33a5b",
+  "amount": 1,
+  "status": -1,
+  "delivered": null,
+  "receipted": 1,
+  "shippingAddress": null,
+  "createdAt": {
+    "$date": "2024-06-16T08:25:58.739Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:38:36.046Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "666ea50d1279c9709c3ece49"
+  },
+  "user": {
+    "$oid": "66368aaef59c3564e060bf15"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJK-48f8777a-35bf-44ea-9983-829788883e3c",
+  "amount": 1850,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "createdAt": {
+    "$date": "2024-06-16T08:40:45.216Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:38:39.530Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "667026f71a366764e9bf4c13"
+  },
+  "user": {
+    "$oid": "667026da1a366764e9bf4c0c"
+  },
+  "phoneNumber": "254745130978",
+  "referenceNumber": "CJK-3532df51-ec15-45d5-a242-b8a9560433e5",
+  "amount": 1850,
+  "status": 0,
+  "delivered": 1,
+  "receipted": 0,
+  "shippingAddress": null,
+  "createdAt": {
+    "$date": "2024-06-17T12:07:19.563Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "667027851a366764e9bf4c20"
+  },
+  "user": {
+    "$oid": "667026da1a366764e9bf4c0c"
+  },
+  "phoneNumber": "254745130978",
+  "referenceNumber": "CJK-40e74d6c-7132-40e0-af8c-095839864086",
+  "amount": 1850,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "createdAt": {
+    "$date": "2024-06-17T12:09:41.165Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66706d341a366764e9bf8191"
+  },
+  "user": {
+    "$oid": "66368aaef59c3564e060bf15"
+  },
+  "phoneNumber": "254724753275",
+  "referenceNumber": "CJK-dc49865c-06f3-40ce-a150-e5eb3ce07821",
+  "amount": 1850,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "createdAt": {
+    "$date": "2024-06-17T17:07:00.075Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:38:49.978Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66707016829ab09e453619f7"
+  },
+  "user": {
+    "$oid": "6637839066c84da7f9c9078c"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJK-afc5fbed-47cd-4f45-96ab-991ce374af99",
+  "amount": 1850,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "createdAt": {
+    "$date": "2024-06-17T17:19:18.035Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:38:58.515Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "667409b0829ab09e453881eb"
+  },
+  "user": {
+    "$oid": "66740914829ab09e45387c32"
+  },
+  "phoneNumber": "254793657997",
+  "referenceNumber": "CJK-149dec5f-45b6-4a3c-b70a-84fdba791035",
+  "amount": 1850,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "createdAt": {
+    "$date": "2024-06-20T10:51:28.969Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6676f03e829ab09e4539e91b"
+  },
+  "user": {
+    "$oid": "6639d1d676f6b58b41e306f0"
+  },
+  "phoneNumber": "254791574998",
+  "referenceNumber": "CJK-d422bec0-1796-4a45-8d7f-e4e77f97e124",
+  "amount": 1850,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "createdAt": {
+    "$date": "2024-06-22T15:39:42.962Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:39:02.730Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6677df3b829ab09e453a3c27"
+  },
+  "user": {
+    "$oid": "6638d88dc53573a98441be98"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJK-89640f2b-74c5-4dcd-a792-15876fe00917",
+  "amount": 1850,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "createdAt": {
+    "$date": "2024-06-23T08:39:23.552Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:39:11.259Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "667db3fe4e04ef71c1f8b1e9"
+  },
+  "user": {
+    "$oid": "6637839066c84da7f9c9078c"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJK-8050abc1-ff69-4c2c-8c76-5caf2c168aa9",
+  "amount": 3145,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-06-27T18:48:30.428Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "667ea33f4e04ef71c1f8cf7c"
+  },
+  "user": {
+    "$oid": "667ea3294e04ef71c1f8cf75"
+  },
+  "phoneNumber": "254790544649",
+  "referenceNumber": "CJK-47f5b79a-e1f6-4f67-96f6-8d684ec01ea6",
+  "amount": 3700,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-06-28T11:49:19.192Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6680ef254e04ef71c1f91e6c"
+  },
+  "user": {
+    "$oid": "6637839066c84da7f9c9078c"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJK-d67dde98-8f62-4299-93b4-f37d6c2781d5",
+  "amount": 1573,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-06-30T05:37:41.128Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:39:14.946Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6683eb7eaaf411e8690f3378"
+  },
+  "user": {
+    "$oid": "6637839066c84da7f9c9078c"
+  },
+  "phoneNumber": "254742836404",
+  "referenceNumber": "CJKE-374704f6-ec62-4daf-a5a0-02988fc8c1a0",
+  "amount": 1,
+  "status": -1,
+  "delivered": null,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-02T11:58:55.001Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:39:24.806Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66842e662dba1da0517584e0"
+  },
+  "user": {
+    "$oid": "6637839066c84da7f9c9078c"
+  },
+  "phoneNumber": "254742836404",
+  "referenceNumber": "CJKE-76bd070c-f22c-43b1-8b15-806d4d18cd1e",
+  "amount": 1,
+  "status": -1,
+  "delivered": null,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-07-02T16:44:22.308Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:39:20.519Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66944d62b75128ba094eb7b7"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-1b322f31-71c7-430d-a435-26c29288d70e",
+  "amount": 1850,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-14T22:12:50.429Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:39:45.765Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66944da6b75128ba094eb7c3"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-d030658c-e90a-4eae-9192-b55337f89c12",
+  "amount": 1850,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-14T22:13:58.346Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:39:43.021Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66944e4db75128ba094eb878"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-5f41009f-12bf-47bd-89ab-292692718ff6",
+  "amount": 12950,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-14T22:16:45.133Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:39:48.716Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6694a01ab75128ba094ebd0c"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-4a60247b-c46f-4cae-a3bf-3b79fcf0ec3a",
+  "amount": 7400,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-15T04:05:46.251Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:39:52.433Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6694a06bb75128ba094ebd1f"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254733792164",
+  "referenceNumber": "CJKE-83b7ad98-bc31-46c6-b0be-8b7c1fed15f2",
+  "amount": 7400,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-15T04:07:07.780Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:39:56.749Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6697cd1bb75128ba094f45eb"
+  },
+  "user": {
+    "$oid": "66368aaef59c3564e060bf15"
+  },
+  "phoneNumber": "254742836404",
+  "referenceNumber": "CJKE-2f23e871-4a06-44e9-aaf6-1d1a3505a6a9",
+  "amount": 1850,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-17T13:54:35.664Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:40:03.519Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6697d109b75128ba094f4be9"
+  },
+  "user": {
+    "$oid": "6697d0fbb75128ba094f4bde"
+  },
+  "phoneNumber": "254727941329",
+  "referenceNumber": "CJKE-52dd4bd6-74e2-412c-967f-285f904963d7",
+  "amount": 1850,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-17T14:11:21.646Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6697f8adb75128ba094f587a"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254733792164",
+  "referenceNumber": "CJKE-66cf4034-72e1-48cd-a9ce-09fb89c97960",
+  "amount": 3700,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-17T17:00:29.212Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:40:07.440Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6697f941b75128ba094f5889"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-3585c3a4-157d-404e-bd93-ad8803401ac8",
+  "amount": 3700,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-17T17:02:57.317Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:40:12.139Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66995b8ab75128ba094f8cde"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-959368ac-be6a-465a-97d5-4c38d39f223e",
+  "amount": 10545,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-07-18T18:14:34.321Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:40:14.742Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "669973c9b75128ba094f9671"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-c3329a99-0acd-4238-8aec-35775ce26a6a",
+  "amount": 11100,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-18T19:58:01.276Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:40:17.890Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "6699740db75128ba094f96a0"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-00f20b1c-0068-4de5-8b02-7506bed7a50f",
+  "amount": 11100,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-18T19:59:09.138Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:40:20.241Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66997450b75128ba094f96ae"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-1505c453-86ec-44cc-b5e7-c715a97290db",
+  "amount": 11100,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-18T20:00:16.045Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:40:24.374Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66997496b75128ba094f96bc"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-64625607-8a3b-40a2-b70b-ee803d035c26",
+  "amount": 11100,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-18T20:01:26.220Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:40:28.503Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "669a7ce9b75128ba094fcda9"
+  },
+  "user": {
+    "$oid": "6638f3c668e973c9a71e4e67"
+  },
+  "phoneNumber": "254724753175",
+  "referenceNumber": "CJKE-e0ad1ffc-4b74-4efb-94e2-1f275f090114",
+  "amount": 3700,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-07-19T14:49:13.366Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:40:35.165Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "669f35dbb75128ba095093b3"
+  },
+  "user": {
+    "$oid": "669e81d4b75128ba09507e79"
+  },
+  "phoneNumber": "254791557875",
+  "referenceNumber": "CJKE-e040dc20-b3c6-4292-8ddd-a02042606833",
+  "amount": 3515,
+  "status": 0,
+  "delivered": 1,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-07-23T04:47:23.351Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66a3897fb75128ba095153b5"
+  },
+  "user": {
+    "$oid": "66a38956b75128ba09515365"
+  },
+  "phoneNumber": "254758454399",
+  "referenceNumber": "CJKE-93ec4162-39d1-4f84-ac01-69da66f2742a",
+  "amount": 1758,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-07-26T11:33:19.402Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66ab6897b75128ba0953fcfc"
+  },
+  "user": {
+    "$oid": "66ab683cb75128ba0953fcd4"
+  },
+  "phoneNumber": "254714200408",
+  "referenceNumber": "CJKE-e6062062-23f0-4301-a74d-feefa03536af",
+  "amount": 1850,
+  "status": 0,
+  "delivered": 1,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-01T10:51:03.790Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66ab6994b75128ba0953fd81"
+  },
+  "user": {
+    "$oid": "66ab683cb75128ba0953fcd4"
+  },
+  "phoneNumber": "254714200408",
+  "referenceNumber": "CJKE-17f39b9b-2145-4f5b-94cd-83148befdf33",
+  "amount": 1850,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-01T10:55:16.822Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66abd395b75128ba0954311b"
+  },
+  "user": {
+    "$oid": "66ab683cb75128ba0953fcd4"
+  },
+  "phoneNumber": "254714200408",
+  "referenceNumber": "CJKE-d7701f5c-e816-45ba-a54c-cd2e94f0e607",
+  "amount": 1850,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-01T18:27:33.272Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66abec46b75128ba09544253"
+  },
+  "user": {
+    "$oid": "66abec2ab75128ba095441d5"
+  },
+  "phoneNumber": "254769299319",
+  "referenceNumber": "CJKE-32b10ebc-bcf1-431c-81ca-fe4d2f59fc34",
+  "amount": 1758,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-08-01T20:12:54.219Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66ac9aafb75128ba09547033"
+  },
+  "user": {
+    "$oid": "66ac9a75b75128ba0954702b"
+  },
+  "phoneNumber": "254798618523",
+  "referenceNumber": "CJKE-c1a9a534-7bc9-422b-9460-dd68b067155b",
+  "amount": 1850,
+  "status": 0,
+  "delivered": 1,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-08-02T08:37:03.894Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66ac9afbb75128ba0954703f"
+  },
+  "user": {
+    "$oid": "66ac9a75b75128ba0954702b"
+  },
+  "phoneNumber": "254798618523",
+  "referenceNumber": "CJKE-e2d8071c-7a21-4dbf-9476-a012a3aabfe2",
+  "amount": 1850,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-08-02T08:38:19.078Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66accb95b75128ba09548685"
+  },
+  "user": {
+    "$oid": "66accb78b75128ba0954867e"
+  },
+  "phoneNumber": "254708598909",
+  "referenceNumber": "CJKE-b07e39c8-47f8-4161-99f2-71c0d48e4a93",
+  "amount": 1850,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-02T12:05:41.218Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66ad2d42b75128ba0954aad4"
+  },
+  "user": {
+    "$oid": "66ad2d1bb75128ba0954aacd"
+  },
+  "phoneNumber": "254745158226",
+  "referenceNumber": "CJKE-f3b50d15-ce1d-41be-acb1-83c21b937b5f",
+  "amount": 1850,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-02T19:02:26.458Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66adfb3db75128ba0954e02e"
+  },
+  "user": {
+    "$oid": "66adfabfb75128ba0954df12"
+  },
+  "phoneNumber": "254798254724",
+  "referenceNumber": "CJKE-bc04f45a-0d65-4018-a0aa-08bcada0a0e5",
+  "amount": 1850,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-03T09:41:17.634Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66ae3cd8b75128ba0954faf5"
+  },
+  "user": {
+    "$oid": "66ae3cbcb75128ba0954faec"
+  },
+  "phoneNumber": "254796500567",
+  "referenceNumber": "CJKE-eb88e25b-3353-4222-8156-c081f057b662",
+  "amount": 1758,
+  "status": 0,
+  "delivered": 1,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-08-03T14:21:12.261Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66ae4fc8b75128ba0955057c"
+  },
+  "user": {
+    "$oid": "66ae3cbcb75128ba0954faec"
+  },
+  "phoneNumber": "254796500567",
+  "referenceNumber": "CJKE-ba21d20d-7468-4de6-8a9e-daf5680963ad",
+  "amount": 1758,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-08-03T15:42:00.191Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66afd206b75128ba09557b9b"
+  },
+  "user": {
+    "$oid": "66afd1f6b75128ba09557b94"
+  },
+  "phoneNumber": "254794865177",
+  "referenceNumber": "CJKE-a70b9e59-cd84-4129-86da-d46e5fb3dd40",
+  "amount": 1850,
+  "status": 0,
+  "delivered": 1,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-04T19:09:58.096Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66b1e26f494c99212d5f13c7"
+  },
+  "user": {
+    "$oid": "66b1e206494c99212d5f132e"
+  },
+  "phoneNumber": "254716888459",
+  "referenceNumber": "CJKE-ef718274-2754-47cc-96ea-79e36f89b7cb",
+  "amount": 1758,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-08-06T08:44:31.914Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66b349ab494c99212d5f56c0"
+  },
+  "user": {
+    "$oid": "66b3497e494c99212d5f56b7"
+  },
+  "phoneNumber": "254742309620",
+  "referenceNumber": "CJKE-965f7f68-830c-425f-b3cd-201db6a0580d",
+  "amount": 1758,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-08-07T10:17:15.868Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66b3e39fbda857989115524e"
+  },
+  "user": {
+    "$oid": "6637839066c84da7f9c9078c"
+  },
+  "phoneNumber": "254745531634",
+  "referenceNumber": "CJKE-042dc54e-13b4-4a28-a26d-03184d67980b",
+  "amount": 1850,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-07T21:14:07.305Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:38:20.589Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66b4a2180424e95bbb2b1f4f"
+  },
+  "user": {
+    "$oid": "66b3497e494c99212d5f56b7"
+  },
+  "phoneNumber": "254745752557",
+  "referenceNumber": "CJKE-fa2c1372-01e0-4704-b556-da3bbc35e604",
+  "amount": 1758,
+  "status": 1,
+  "delivered": 1,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": {
+    "$oid": "667da4c1dcc93ca13f811723"
+  },
+  "createdAt": {
+    "$date": "2024-08-08T10:46:48.518Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-11T19:50:11.697Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66b7bb9821fd093466fb4f0b"
+  },
+  "user": {
+    "$oid": "6637839066c84da7f9c9078c"
+  },
+  "phoneNumber": "254742836404",
+  "referenceNumber": "CJKE-5be639e8-e807-4571-b80d-27988626a25b",
+  "amount": 1000,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-10T19:12:24.870Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:38:15.753Z"
+  },
+  "__v": 0,
+  "orderItemsNumber": 1
+},
+{
+  "_id": {
+    "$oid": "66b920a79e57f70ca025faf9"
+  },
+  "user": {
+    "$oid": "6637839066c84da7f9c9078c"
+  },
+  "phoneNumber": "254742836404",
+  "referenceNumber": "CJKE-0c81d6e3-ff40-4bed-baf5-80a50b7a319d",
+  "amount": 3700,
+  "orderItemsNumber": 2,
+  "status": -1,
+  "delivered": null,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-11T20:35:51.346Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-12T15:38:08.616Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66bf0c8a007a8b32eb8aa586"
+  },
+  "user": {
+    "$oid": "66bf0c72007a8b32eb8aa557"
+  },
+  "phoneNumber": "254112187010",
+  "referenceNumber": "CJKE-68f051b0-26b5-40b1-9998-b78f236fef5f",
+  "amount": 1850,
+  "orderItemsNumber": 1,
+  "status": 0,
+  "delivered": 0,
+  "printed": 0,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-16T08:23:38.478Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-16T08:23:38.478Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66c5a35e007a8b32eb8bdbbc"
+  },
+  "user": {
+    "$oid": "66c5a349007a8b32eb8bdbb5"
+  },
+  "phoneNumber": "254742846216",
+  "referenceNumber": "CJKE-651f1d17-e2f8-4c82-ab62-f6062e43a832",
+  "amount": 1295,
+  "orderItemsNumber": 1,
+  "status": null,
+  "delivered": 1,
+  "printed": 0,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-21T08:20:46.388Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-21T11:49:00.969Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66c70355ba51e87ee41dd9aa"
+  },
+  "user": {
+    "$oid": "66c7032dba51e87ee41dd9a3"
+  },
+  "phoneNumber": "254718444001",
+  "referenceNumber": "CJKE-c466db4f-4421-435a-b434-30bfd5122066",
+  "amount": 2590,
+  "orderItemsNumber": 2,
+  "status": null,
+  "delivered": 1,
+  "printed": 0,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-22T09:22:29.785Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:42:06.250Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66c7259eba51e87ee41ddedc"
+  },
+  "user": {
+    "$oid": "66c7032dba51e87ee41dd9a3"
+  },
+  "phoneNumber": "254718444001",
+  "referenceNumber": "CJKE-ba553af4-51cd-4edc-abf4-6f24ac1253b0",
+  "amount": 1295,
+  "orderItemsNumber": 1,
+  "status": 0,
+  "delivered": 0,
+  "printed": 0,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-22T11:48:46.530Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-22T11:48:46.530Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66c725f3ba51e87ee41ddee9"
+  },
+  "user": {
+    "$oid": "66c7032dba51e87ee41dd9a3"
+  },
+  "phoneNumber": "254718444001",
+  "referenceNumber": "CJKE-1d713816-9777-497d-9992-0f7318be754f",
+  "amount": 1295,
+  "orderItemsNumber": 1,
+  "status": null,
+  "delivered": 1,
+  "printed": 0,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-22T11:50:11.785Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:41:47.853Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66c76159ba51e87ee41df2d5"
+  },
+  "user": {
+    "$oid": "66c76129ba51e87ee41df2ce"
+  },
+  "phoneNumber": "254701641911",
+  "referenceNumber": "CJKE-e7da30bc-23aa-4226-96ff-31b4d5d613c5",
+  "amount": 1295,
+  "orderItemsNumber": 1,
+  "status": null,
+  "delivered": 1,
+  "printed": 0,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-22T16:03:37.808Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-27T16:41:37.541Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66d02c9cba51e87ee41f4b56"
+  },
+  "user": {
+    "$oid": "66d02c87ba51e87ee41f4b4f"
+  },
+  "phoneNumber": "254745867380",
+  "referenceNumber": "CJKE-dc0ccc2e-1913-4781-8367-b80688c837dc",
+  "amount": 1850,
+  "orderItemsNumber": 1,
+  "status": 0,
+  "delivered": 0,
+  "printed": 0,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-29T08:09:00.213Z"
+  },
+  "updatedAt": {
+    "$date": "2024-08-29T08:09:00.213Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66d063f6ba51e87ee41f5383"
+  },
+  "user": {
+    "$oid": "66d063ddba51e87ee41f537b"
+  },
+  "phoneNumber": "254758557312",
+  "referenceNumber": "CJKE-d3ab5fec-90c8-42b2-bf82-3a0d2a0edd09",
+  "amount": 1850,
+  "orderItemsNumber": 1,
+  "status": null,
+  "delivered": 1,
+  "printed": 0,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-08-29T12:05:10.516Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-11T09:42:23.274Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66d403b9ba51e87ee41ff05d"
+  },
+  "user": {
+    "$oid": "66d403a6ba51e87ee41ff056"
+  },
+  "phoneNumber": "254111266884",
+  "referenceNumber": "CJKE-47163925-4443-41d7-b260-bc7e5799f661",
+  "amount": 3700,
+  "orderItemsNumber": 2,
+  "status": null,
+  "delivered": 1,
+  "printed": 0,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-09-01T06:03:37.629Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-11T09:42:13.451Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66d9c2c8ba51e87ee420a6ec"
+  },
+  "user": {
+    "$oid": "66d9c2b3ba51e87ee420a6e4"
+  },
+  "phoneNumber": "254784147430",
+  "referenceNumber": "CJKE-6e404e05-deb3-4e5a-8384-dde9e18ef96f",
+  "amount": 1850,
+  "orderItemsNumber": 1,
+  "status": 0,
+  "delivered": 0,
+  "printed": 0,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-09-05T14:40:08.087Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-05T14:40:08.087Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66dab6adba51e87ee420c939"
+  },
+  "user": {
+    "$oid": "66dab68dba51e87ee420c932"
+  },
+  "phoneNumber": "254798021042",
+  "referenceNumber": "CJKE-b8254f10-b597-469d-85f2-79462b688044",
+  "amount": 1850,
+  "orderItemsNumber": 1,
+  "status": 1,
+  "delivered": 0,
+  "printed": 0,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-09-06T08:00:45.801Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-06T08:02:04.451Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66e120e8ba51e87ee4218ca2"
+  },
+  "user": {
+    "$oid": "66e120d3ba51e87ee4218c9c"
+  },
+  "phoneNumber": "254700775732",
+  "referenceNumber": "CJKE-0acedb73-87c5-4059-8b77-fceff07417bd",
+  "amount": 1850,
+  "orderItemsNumber": 1,
+  "status": 1,
+  "delivered": 0,
+  "printed": 0,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-09-11T04:47:36.058Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-11T04:49:04.899Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66e70ca1ba51e87ee4225a59"
+  },
+  "user": {
+    "$oid": "6639d1d676f6b58b41e306f0"
+  },
+  "phoneNumber": "254791574998",
+  "referenceNumber": "CJKE-431e0f8f-cfce-4bf5-84e7-d7df2b82ccf9",
+  "amount": 1850,
+  "orderItemsNumber": 1,
+  "status": 0,
+  "delivered": 0,
+  "printed": 0,
+  "receipted": 0,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-09-15T16:34:41.927Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-15T16:34:41.927Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "66e9d1d1ba51e87ee422bbd3"
+  },
+  "user": {
+    "$oid": "66e9d16dba51e87ee422bbca"
+  },
+  "phoneNumber": "254706570357",
+  "referenceNumber": "CJKE-af0276c7-1b73-4e07-ac0b-689d7ca663c0",
+  "amount": 1850,
+  "orderItemsNumber": 1,
+  "status": 1,
+  "delivered": 0,
+  "printed": 0,
+  "receipted": 1,
+  "shippingAddress": null,
+  "promoCode": null,
+  "createdAt": {
+    "$date": "2024-09-17T19:00:33.303Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-17T19:01:03.979Z"
+  },
+  "__v": 0
+}]
